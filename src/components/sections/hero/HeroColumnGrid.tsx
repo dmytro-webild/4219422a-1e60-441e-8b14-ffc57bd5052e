@@ -37,7 +37,7 @@ const HeroColumnGrid = ({
       <div className="absolute inset-0 z-0">
         <MirrorStage
           model={modernCarModel}
-          title="WM GUTACHTEN"
+          title="WM GUTACHTENZENTRALE"
           glow="#2563eb"
           angle={-25}
           tilt={4}

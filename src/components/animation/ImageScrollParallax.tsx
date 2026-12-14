@@ -16,7 +16,7 @@ type ImageScrollParallaxProps = {
 };
 
 const ImageScrollParallax = ({
-  imageSrc = "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  imageSrc = "photo://professional car appraiser inspecting modern vehicle in workshop",
   imageAlt = "",
   strength = 0.15,
   className = "",

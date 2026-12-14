@@ -24,8 +24,8 @@ type ContactColumnWindowProps = {
 };
 
 const defaults: Photo[] = [
-  { imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-mechanic-inspecting-car_23-2148327519.jpg", imageAlt: "Front view female mechanic inspecting car" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/worker-fixes-damaged-car-motor-using-vr_482257-91110.jpg", imageAlt: "Worker fixes damaged car motor using VR" },
+  { imageSrc: "photo://professional car appraiser inspecting modern car in workshop", imageAlt: "Kfz-Gutachten und Schadensanalyse in der Werkstatt" },
+  { imageSrc: "photo://automotive expert running computer diagnostics on modern vehicle", imageAlt: "Diagnose und Kfz-Gutachten Vor-Ort" },
 ];
 
 const fieldDefs = [

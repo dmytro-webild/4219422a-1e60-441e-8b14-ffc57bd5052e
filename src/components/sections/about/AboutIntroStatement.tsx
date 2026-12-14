@@ -26,8 +26,8 @@ const AboutIntroStatement = ({
   label = "Introduction",
   title = "We build and run clean energy infrastructure that powers heavy industry, so the companies that make things can keep making them on solar, wind and stored power.",
   button = { text: "Learn more", href: "#about" },
-  imageSrc = "https://img.b2bpic.net/free-photo/car-salesperson-with-laptop-checking-vehicle-specifications-local-dealership-showroom_342744-739.jpg",
-  imageAlt = "Car salesperson with laptop checking vehicle specifications in local dealership showroom",
+  imageSrc = "photo://professional vehicle appraiser inspecting modern luxury car in clean workshop",
+  imageAlt = "Zertifizierter Kfz-Gutachter der WM Gutachtenzentrale bei der Fahrzeugprüfung",
   ariaLabel,
   className,
 }: AboutIntroStatementProps) => {
