@@ -21,13 +21,11 @@ type ServicesIndustryTilesProps = {
   className?: string;
 };
 
-const photo = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&w=800`;
-
 const defaultItems: Industry[] = [
-  { title: "Data centres", description: "Round the clock power with storage on site.", facts: ["Battery storage bridges grid dips", "Solar and storage on one contract", "Monitored daily from Rotterdam"], imageSrc: photo(4508751), imageAlt: "Server aisle in a data centre", href: "#contact" },
-  { title: "Manufacturing", description: "Rooftop solar sized to your shift pattern.", facts: ["Rooftop arrays from 200 kWp", "Load matched to shift schedules", "Installed without stopping lines"], imageSrc: photo(5824883), imageAlt: "Workshop floor", href: "#contact" },
-  { title: "Logistics", description: "Charging and power for fleets and hubs.", facts: ["Depot charging for electric trucks", "Peak shaving at busy loading hours", "Grid upgrades handled for you"], imageSrc: photo(13961751), imageAlt: "Fleet of trucks from above", href: "#contact" },
-  { title: "Agriculture", description: "Field solar that shares land with crops.", facts: ["Panels raised above working crops", "Irrigation pumps run on daytime sun", "Land leases set for 25 years"], imageSrc: photo(1166209), imageAlt: "Field at sunset", href: "#contact" },
+  { title: "Data centres", description: "Round the clock power with storage on site.", facts: ["Battery storage bridges grid dips", "Solar and storage on one contract", "Monitored daily from Rotterdam"], href: "#contact" },
+  { title: "Manufacturing", description: "Rooftop solar sized to your shift pattern.", facts: ["Rooftop arrays from 200 kWp", "Load matched to shift schedules", "Installed without stopping lines"], href: "#contact" },
+  { title: "Logistics", description: "Charging and power for fleets and hubs.", facts: ["Depot charging for electric trucks", "Peak shaving at busy loading hours", "Grid upgrades handled for you"], href: "#contact" },
+  { title: "Agriculture", description: "Field solar that shares land with crops.", facts: ["Panels raised above working crops", "Irrigation pumps run on daytime sun", "Land leases set for 25 years"], href: "#contact" },
 ];
 
 const strips = [0, 1, 2, 3];
