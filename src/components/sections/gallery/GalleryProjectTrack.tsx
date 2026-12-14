@@ -36,42 +36,42 @@ const DEFAULT_ITEMS: Project[] = [
     title: "Unfallgutachten & Schadensaufnahme",
     category: "Unfallservice",
     description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
-    imageSrc: "photo://car accident damage inspection",
+    imageSrc: "https://img.b2bpic.net/free-photo/mobile-phone-hand-car-repair-service-center-blurred-background_493343-29999.jpg",
     href: "#contact",
   },
   {
     title: "Oldtimer & Klassiker Wertgutachten",
     category: "Wertanalyse",
     description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
-    imageSrc: "photo://vintage classic car detail",
+    imageSrc: "https://img.b2bpic.net/free-photo/digital-art-illustration-vintage-car-radio_23-2151356037.jpg",
     href: "#contact",
   },
   {
     title: "Yacht- & Bootsgutachten",
     category: "Maritim",
     description: "Fachgerechte Bewertung von Sportbooten, Motoryachten & Schiffen in NRW.",
-    imageSrc: "photo://luxury yacht in marina",
+    imageSrc: "https://img.b2bpic.net/free-photo/scenic-view-harbor-penyal-d-ifac-natural-park-calp-spain_181624-51320.jpg",
     href: "#contact",
   },
   {
     title: "Technisches Gutachten & Beweissicherung",
     category: "Technikcheck",
     description: "Gerichtsfeste Ursachenanalyse bei Motorschäden & Aggregatmängeln.",
-    imageSrc: "photo://car engine technical inspection",
+    imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-woman-talking_23-2150171288.jpg",
     href: "#contact",
   },
   {
     title: "Leasingrückgabe Begutachtung",
     category: "Kostenersparnis",
     description: "Schutz vor überhöhten Minderwert-Forderungen der Leasinggesellschaft.",
-    imageSrc: "photo://car leasing return check",
+    imageSrc: "https://img.b2bpic.net/free-photo/woman-salesperson-asking-sign-some-documents-car-dealership_651396-2022.jpg",
     href: "#contact",
   },
   {
     title: "Gebrauchtwagencheck vor dem Kauf",
     category: "Kaufberatung",
     description: "Unabhängige Kaufprüfung vor Ort zur Vermeidung von verdeckten Schäden.",
-    imageSrc: "photo://car inspection auto repair shop",
+    imageSrc: "https://img.b2bpic.net/free-photo/young-auto-repairman-working-car-engine-while-using-digital-tablet-repair-shop_637285-4309.jpg",
     href: "#contact",
   },
 ];
@@ -88,7 +88,7 @@ const GalleryProjectTrack = ({
   const kit = useKitMotion();
 
   const carouselItems: LiquidGlassItem[] = items.map((item) => ({
-    image: item.imageSrc || "photo://car inspection auto repair shop",
+    image: item.imageSrc || "https://img.b2bpic.net/free-photo/male-female-mechanics-working-shop-car_23-2150170025.jpg",
     title: item.title,
     subtitle: item.category ? `${item.category}${item.description ? ` • ${item.description}` : ""}` : item.description,
     href: item.href || "#contact",
