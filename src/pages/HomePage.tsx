@@ -79,7 +79,7 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://images.pexels.com/photos/7144174/pexels-photo-7144174.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7144174",
+              imageSrc: "https://images.pexels.com/photos/18865571/pexels-photo-18865571.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=18865571",
               imageAlt: "Business man sitting on the back sit of a car using tablet",
               href: "#contact"
             },
