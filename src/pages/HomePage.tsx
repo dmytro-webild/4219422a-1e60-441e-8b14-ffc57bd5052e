@@ -35,7 +35,7 @@ export default function HomePage() {
             text: "Unsere Leistungen",
             href: "#services"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NTLYHtSu6Ozl7WAhGZokJqyHS9/uploaded-1797272201836-pnddp1k9.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NTLYHtSu6Ozl7WAhGZokJqyHS9/uploaded-1797272329493-ar6sgxcm.png"
           imageAlt="Man choosing a car and talking with salesperson"
         />
       </div>
