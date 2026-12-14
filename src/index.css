@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&family=PT+Mono&family=DM+Sans:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&family=PT+Mono&family=DM+Sans:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -40,8 +40,8 @@
   --tint-2: #dbeafe;
   --tint-3: #eff6ff;
 
-  --font-heading: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "PT Mono", ui-monospace, Menlo, monospace;
   --heading-weight: 400;
   --heading-tracking: -0.04em;
@@ -125,14 +125,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: -0.01em;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
