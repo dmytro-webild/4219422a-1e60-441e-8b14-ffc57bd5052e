@@ -35,8 +35,8 @@ export default function HomePage() {
             text: "Unsere Leistungen",
             href: "#services"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/front-view-male-checking-clipboard_23-2148332911.jpg"
-          imageAlt="Front view male checking clipboard"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NTLYHtSu6Ozl7WAhGZokJqyHS9/uploaded-1797269844757-ypvradvp.png"
+          imageAlt="Mark Willemsen – Zertifizierter Kfz-Sachverständiger in Düsseldorf & NRW"
         />
       </div>
 
@@ -55,8 +55,8 @@ export default function HomePage() {
                 "Direkte Abrechnung mit dem Versicherungsträger",
                 "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/salesman-using-green-screen-tablet-present-car-addons-options-clients_482257-124114.jpg",
-              imageAlt: "Salesman using green screen tablet to present car addons options to clients",
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-wrapping-car_23-2149385726.jpg",
+              imageAlt: "Medium shot man wrapping car",
               href: "#contact"
             },
             {
@@ -67,8 +67,8 @@ export default function HomePage() {
                 "Objektive Wertermittlung für An- und Verkauf",
                 "Detaillierte Dokumentation in Wort & Bild"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_1203-7162.jpg",
-              imageAlt: "Headlight lamp car",
+              imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-vehicle-dry-field-cloudy-sky_181624-14279.jpg",
+              imageAlt: "Closeup shot of a vehicle on a dry field under a cloudy sky",
               href: "#contact"
             },
             {
@@ -79,8 +79,8 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/two-men-stand-showroom-against-cars-close-up-sales-manager-suit-that-sells-car-customer-seller-gives-key-customer_146671-14802.jpg",
-              imageAlt: "Two men stand in the showroom against cars. Close-up of a sales manager in a suit that sells a car to a customer. The se",
+              imageSrc: "https://img.b2bpic.net/free-photo/stylish-elegant-people-car-salon_1157-30116.jpg",
+              imageAlt: "Stylish and elegant people in a car salon",
               href: "#contact"
             },
             {
@@ -91,8 +91,8 @@ export default function HomePage() {
                 "Kostenfreie Fahrzeugaufnahme & Beweissicherung an unserem Büro",
                 "Kompetente Kaufberatung & Gebrauchtwagencheck vor Ort"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-working-with-wires-workshop_23-2147897983.jpg",
-              imageAlt: "Mechanic working with wires at workshop",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-examining-car-with-lamp_1170-1291.jpg",
+              imageAlt: "Mechanic examining a car with lamp",
               href: "#contact"
             }
           ]}
@@ -102,7 +102,7 @@ export default function HomePage() {
       <div id="gallery" data-webild-section="GalleryProjectTrack" data-webild-section-id="GalleryProjectTrack-1" data-section="gallery" data-scene>
         <GalleryProjectTrack
           title="Gutachten-Kategorien im Überblick"
-          hoverLabel="Mehr erfahren"
+          hoverLabel="Kategorie wählen & Gutachten anfordern"
           button={{
             text: "Jetzt Kontakt aufnehmen",
             href: "#contact"
@@ -110,39 +110,51 @@ export default function HomePage() {
           items={[
             {
               title: "Unfallgutachten & Schadensaufnahme",
-              imageSrc: "https://img.b2bpic.net/free-photo/showroom-salesman-showing-price-list-green-screen-tablet-clients_482257-118357.jpg",
-              imageAlt: "Showroom salesman showing price list on green screen tablet to clients",
-              href: "#services"
+              category: "Unfallservice",
+              description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
+              imageSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-checking-car-s-performance-while-running-diagnostic-laptop-repair-shop_637285-7674.jpg",
+              imageAlt: "Mid adult mechanic checking cars performance while running diagnostic on laptop in a repair shop",
+              href: "#contact"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-expensive-barber-shop-chair_23-2148256916.jpg",
-              imageAlt: "Close-up expensive barber shop chair",
-              href: "#services"
+              category: "Wertanalyse",
+              description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-brides-are-riding-retro-cars_8353-9618.jpg",
+              imageAlt: "Happy brides are riding in retro cars",
+              href: "#contact"
             },
             {
               title: "Yacht- & Bootsgutachten",
-              imageSrc: "https://img.b2bpic.net/free-photo/miami-bayside-landscape_23-2151636497.jpg",
-              imageAlt: "Miami bayside landscape",
-              href: "#services"
+              category: "Maritim",
+              description: "Fachgerechte Bewertung von Sportbooten, Motoryachten & Schiffen in NRW.",
+              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-yacht-body-water-new-zealand_181624-14060.jpg",
+              imageAlt: "Vertical shot of a yacht on body of water in New Zealand",
+              href: "#contact"
             },
             {
-              title: "Technisches Gutachten & Mängelanalyse",
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1302.jpg",
-              imageAlt: "Mechanic servicing a car engine",
-              href: "#services"
+              title: "Technisches Gutachten & Beweissicherung",
+              category: "Technikcheck",
+              description: "Gerichtsfeste Ursachenanalyse bei Motorschäden & Aggregatmängeln.",
+              imageSrc: "https://img.b2bpic.net/free-photo/male-mechanics-working-together-car-shop_23-2150376981.jpg",
+              imageAlt: "Male mechanics working together on car in the shop",
+              href: "#contact"
             },
             {
-              title: "Leasingrückgabe Beratung",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-man-valet-holding-key_23-2149901404.jpg",
-              imageAlt: "High angle man and valet holding key",
-              href: "#services"
+              title: "Leasingrückgabe Begutachtung",
+              category: "Kostenersparnis",
+              description: "Schutz vor überhöhten Minderwert-Forderungen der Leasinggesellschaft.",
+              imageSrc: "https://img.b2bpic.net/free-photo/stylish-elegant-people-car-salon_1157-30122.jpg",
+              imageAlt: "Stylish and elegant people in a car salon",
+              href: "#contact"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
-              imageSrc: "https://img.b2bpic.net/free-photo/handsome-man-checking-car_23-2148332952.jpg",
-              imageAlt: "Handsome man checking a car",
-              href: "#services"
+              category: "Kaufberatung",
+              description: "Unabhängige Kaufprüfung vor Ort zur Vermeidung von verdeckten Schäden.",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-using-digital-tablet_1170-1350.jpg",
+              imageAlt: "Mechanic using digital tablet",
+              href: "#contact"
             }
           ]}
         />
@@ -158,29 +170,29 @@ export default function HomePage() {
               name: "Michael S.",
               role: "Autofahrer aus Düsseldorf",
               quote: "Nach meinem Auffahrunfall hat Herr Willemsen alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert.",
-              imageSrc: "https://img.b2bpic.net/free-photo/customer-showroom-haggling-with-car-salesperson-price_482257-124105.jpg",
-              imageAlt: "Customer in showroom haggling with car salesperson over price"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-by-car-with-big-red-bow_1303-25663.jpg",
+              imageAlt: "Woman by the car with big red bow"
             },
             {
               name: "Thomas B.",
               role: "Leasingnehmer",
               quote: "Dank der Leasingrückgabe-Begutachtung der WM Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!",
-              imageSrc: "https://img.b2bpic.net/free-photo/handsome-smiling-bearded-businessman-white-shirt-speaking-by-phone-standing-near-his-car-outdoors-streets-city-near-modern-office-center_496169-523.jpg",
-              imageAlt: "Handsome, smiling, bearded businessman in white shirt, speaking by phone and standing near his car outdoors on the stree"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-handsome-business-man-choosing-car-car-showroom_1303-17889.jpg",
+              imageAlt: "Young handsome business man choosing a car in a car showroom"
             },
             {
               name: "Dr. Andreas K.",
               role: "Oldtimer-Sammler",
               quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell.",
-              imageSrc: "https://img.b2bpic.net/free-photo/stylish-bearded-male-dressed-brown-leather-jacket-sits-wheel-tuned-retro-car-with-open-door_613910-19234.jpg",
-              imageAlt: "Stylish bearded male dressed in brown leather jacket sits behind the wheel of a tuned retro car with open door."
+              imageSrc: "https://img.b2bpic.net/free-photo/lady-car_1157-7449.jpg",
+              imageAlt: "lady in a car"
             },
             {
               name: "Sabine M.",
               role: "Gebrauchtwagenkäuferin",
               quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die WM Gutachtenzentrale!",
-              imageSrc: "https://img.b2bpic.net/free-photo/two-stylish-women-car-salon_1157-20851.jpg",
-              imageAlt: "Two stylish women in a car salon"
+              imageSrc: "https://img.b2bpic.net/free-photo/full-length-confident-young-businesswoman-coming-out-her-vehicle_496169-1184.jpg",
+              imageAlt: "Full length of confident young businesswoman coming out her vehicle"
             }
           ]}
         />
@@ -231,16 +243,16 @@ export default function HomePage() {
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/building-garage-door_1150-10767.jpg",
-              imageAlt: "building and garage door"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-couple-talking-sales-person-car-showroom_1303-20433.jpg",
+              imageAlt: "Young couple talking to a sales person in a car showroom"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-people-looking-car_23-2150171225.jpg",
-              imageAlt: "Front view people looking at car"
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-repairing-car-workshop_329181-11818.jpg",
+              imageAlt: "Mechanic repairing a car in the workshop"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/metallic-key-still-life_23-2151011256.jpg",
-              imageAlt: "Metallic key still life"
+              imageSrc: "https://img.b2bpic.net/free-photo/low-angle-man-wearing-sunglasses_23-2150321016.jpg",
+              imageAlt: "Low angle man wearing sunglasses"
             }
           ]}
           sendingText="Wird gesendet..."

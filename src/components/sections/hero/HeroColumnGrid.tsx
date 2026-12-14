@@ -1,8 +1,10 @@
 "use client";
 
+import { useMemo } from "react";
 import { motion } from "motion/react";
 import MirrorStage from "@/components/showcase/MirrorStage";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
+import { createOldtimerCar } from "@/components/models/OldtimerCar";
 
 type Cta = { text: string; href?: string };
 
@@ -24,15 +26,17 @@ const HeroColumnGrid = ({
   primaryButton = { text: "Jetzt Gutachten anfordern / 24h Service", href: "#contact" },
   scrollHint = "24/7 Notdienst • Tel: 0211 / 20529948",
   introDelay = 0,
-  ariaLabel = "Hero section mit 3D Fahrzeug",
+  ariaLabel = "Hero section mit 3D Oldtimer",
   className = "",
 }: HeroColumnGridProps) => {
+  const oldtimerModel = useMemo(() => createOldtimerCar(), []);
+
   return (
     <section aria-label={ariaLabel} className={`relative min-h-[95svh] lg:min-h-svh w-full bg-deep text-white overflow-hidden flex flex-col justify-between pt-[7.5rem] pb-[2.5rem] ${className}`}>
       {/* 3D Mirror Stage background */}
       <div className="absolute inset-0 z-0">
         <MirrorStage
-          modelSrc="https://storage.googleapis.com/webild/default/templates/sports-car-brand/911.glb"
+          model={oldtimerModel}
           title="WM GUTACHTEN"
           glow="#2563eb"
           angle={-25}
