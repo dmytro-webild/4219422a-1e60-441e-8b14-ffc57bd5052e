@@ -37,11 +37,11 @@ const AboutIntroStatement = ({
   const { scrollYProgress } = useScroll({ target: mediaRef, offset: ["start end", "start start"] });
   const clipPath = useTransform(scrollYProgress, (p) => {
     const a = 1 - clamp01(p);
-    return `inset(0% calc((100% - var(--container)) / 2 * ${a}) ${a * 18}% calc((100% - var(--container)) / 2 * ${a}))`;
+    return `inset(${a * 5}% ${a * 5}% ${a * 5}% ${a * 5}%)`;
   });
 
   return (
-    <section aria-label={ariaLabel ?? label ?? "About"} className={cn("relative z-10 flex min-h-svh flex-col bg-background pb-[var(--section-space)] text-foreground", className)}>
+    <section aria-label={ariaLabel ?? label ?? "About"} className={cn("relative z-10 flex flex-col bg-background pb-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto flex w-[var(--container)] flex-col items-start gap-[clamp(1.5rem,2.4vw,2rem)] py-[var(--section-space)]">
         {label && (
           <motion.div
@@ -88,14 +88,14 @@ const AboutIntroStatement = ({
         initial={reduce ? false : "hidden"}
         whileInView="shown"
         viewport={{ once: true, amount: 0 }}
-        className="relative h-[80svh] w-full lg:h-svh"
+        className="relative mx-auto w-[var(--container)] overflow-hidden rounded-[var(--radius-image)] aspect-[16/10] sm:aspect-[16/9] lg:aspect-[16/9] max-h-[640px] shadow-2xl"
       >
         <motion.div data-nav-dark style={reduce ? undefined : { clipPath }} className="absolute inset-0 overflow-hidden will-change-[clip-path]">
           <motion.div
-            variants={{ hidden: { scale: 1.08 }, shown: { scale: 1, transition: { duration: kit.slow, ease: kit.ease } } }}
+            variants={{ hidden: { scale: 1.05 }, shown: { scale: 1, transition: { duration: kit.slow, ease: kit.ease } } }}
             className="absolute inset-0"
           >
-            <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.2} className="absolute inset-0 aspect-auto h-full rounded-none" />
+            <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.12} className="absolute inset-0 aspect-auto h-full rounded-none" />
           </motion.div>
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 grid grid-cols-4">
             {[0, 1, 2, 3].map((column) => (
@@ -112,6 +112,15 @@ const AboutIntroStatement = ({
                 )}
               </div>
             ))}
+          </div>
+          <div className="absolute bottom-6 left-6 z-10 flex items-center gap-3 rounded-2xl bg-slate-950/80 p-3.5 pr-6 backdrop-blur-md border border-white/10 text-white shadow-xl">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-accent text-accent-foreground font-bold font-mono text-sm shrink-0">
+              MW
+            </div>
+            <div>
+              <p className="font-heading font-semibold text-sm">Mark Willemsen</p>
+              <p className="text-xs text-slate-300 font-mono">Inhaber & Zertifizierter Kfz-Sachverständiger</p>
+            </div>
           </div>
         </motion.div>
       </motion.div>

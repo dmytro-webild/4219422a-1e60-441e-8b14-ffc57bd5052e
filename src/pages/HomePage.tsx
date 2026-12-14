@@ -243,16 +243,16 @@ export default function HomePage() {
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/young-couple-talking-sales-person-car-showroom_1303-20433.jpg",
-              imageAlt: "Young couple talking to a sales person in a car showroom"
-            },
-            {
               imageSrc: "https://img.b2bpic.net/free-photo/mechanic-repairing-car-workshop_329181-11818.jpg",
-              imageAlt: "Mechanic repairing a car in the workshop"
+              imageAlt: "Kfz-Gutachten und Schadensanalyse in der Werkstatt"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/low-angle-man-wearing-sunglasses_23-2150321016.jpg",
-              imageAlt: "Low angle man wearing sunglasses"
+              imageSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-checking-car-s-performance-while-running-diagnostic-laptop-repair-shop_637285-7674.jpg",
+              imageAlt: "Diagnose und Kfz-Gutachten Vor-Ort"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/young-couple-talking-sales-person-car-showroom_1303-20433.jpg",
+              imageAlt: "Persönliche Beratung für Ihr Kfz-Gutachten in Düsseldorf & NRW"
             }
           ]}
           sendingText="Wird gesendet..."
