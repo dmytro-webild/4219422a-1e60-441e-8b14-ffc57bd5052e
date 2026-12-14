@@ -19,13 +19,11 @@ export default function HomePage() {
           title="WM Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW"
           description="Zertifizierte Kfz-Unfallgutachten, Wertgutachten, Leasingrückgabe & Beweissicherung. Neutral, unabhängig und rund um die Uhr erreichbar."
           primaryButton={{
-            text: "Gutachten anfordern",
+            text: "Jetzt Gutachten anfordern / 24h Service",
             href: "#contact"
           }}
           scrollHint="24/7 Notdienst • Tel: 0211 / 20529948"
-          imageSrc="https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=1"
-          imageAlt="WM Gutachtenzentrale Schadensaufnahme und Kfz Gutachten"
-          introDelay={1.7}
+          introDelay={0.2}
         />
       </div>
 
@@ -37,8 +35,8 @@ export default function HomePage() {
             text: "Unsere Leistungen",
             href: "#services"
           }}
-          imageSrc="https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg?_wi=1"
-          imageAlt="Kfz Meister und Sachverständiger Mark Willemsen bei der Inspektion"
+          imageSrc="https://img.b2bpic.net/free-photo/front-view-male-checking-clipboard_23-2148332911.jpg"
+          imageAlt="Front view male checking clipboard"
         />
       </div>
 
@@ -57,8 +55,8 @@ export default function HomePage() {
                 "Direkte Abrechnung mit dem Versicherungsträger",
                 "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=2",
-              imageAlt: "Kfz-Unfallgutachten Schadensaufnahme",
+              imageSrc: "https://img.b2bpic.net/free-photo/salesman-using-green-screen-tablet-present-car-addons-options-clients_482257-124114.jpg",
+              imageAlt: "Salesman using green screen tablet to present car addons options to clients",
               href: "#contact"
             },
             {
@@ -69,8 +67,8 @@ export default function HomePage() {
                 "Objektive Wertermittlung für An- und Verkauf",
                 "Detaillierte Dokumentation in Wort & Bild"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg?_wi=1",
-              imageAlt: "Oldtimer und KFZ Wertgutachten",
+              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_1203-7162.jpg",
+              imageAlt: "Headlight lamp car",
               href: "#contact"
             },
             {
@@ -81,8 +79,8 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg?_wi=1",
-              imageAlt: "Leasingrückgabe Gutachten und Schlüsselprüfung",
+              imageSrc: "https://img.b2bpic.net/free-photo/two-men-stand-showroom-against-cars-close-up-sales-manager-suit-that-sells-car-customer-seller-gives-key-customer_146671-14802.jpg",
+              imageAlt: "Two men stand in the showroom against cars. Close-up of a sales manager in a suit that sells a car to a customer. The se",
               href: "#contact"
             },
             {
@@ -93,8 +91,8 @@ export default function HomePage() {
                 "Kostenfreie Fahrzeugaufnahme & Beweissicherung an unserem Büro",
                 "Kompetente Kaufberatung & Gebrauchtwagencheck vor Ort"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/motor.jpg?_wi=1",
-              imageAlt: "Technisches Gutachten Motor und Baugruppen",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-working-with-wires-workshop_23-2147897983.jpg",
+              imageAlt: "Mechanic working with wires at workshop",
               href: "#contact"
             }
           ]}
@@ -112,38 +110,38 @@ export default function HomePage() {
           items={[
             {
               title: "Unfallgutachten & Schadensaufnahme",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=3",
-              imageAlt: "Unfallgutachten Schadensaufnahme",
+              imageSrc: "https://img.b2bpic.net/free-photo/showroom-salesman-showing-price-list-green-screen-tablet-clients_482257-118357.jpg",
+              imageAlt: "Showroom salesman showing price list on green screen tablet to clients",
               href: "#services"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg?_wi=2",
-              imageAlt: "Oldtimer Gutachten",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-expensive-barber-shop-chair_23-2148256916.jpg",
+              imageAlt: "Close-up expensive barber shop chair",
               href: "#services"
             },
             {
               title: "Yacht- & Bootsgutachten",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/bootsgutachten.jpg",
-              imageAlt: "Bootsgutachten und Yachtbewertung",
+              imageSrc: "https://img.b2bpic.net/free-photo/miami-bayside-landscape_23-2151636497.jpg",
+              imageAlt: "Miami bayside landscape",
               href: "#services"
             },
             {
               title: "Technisches Gutachten & Mängelanalyse",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/motor.jpg?_wi=2",
-              imageAlt: "Technisches Gutachten",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1302.jpg",
+              imageAlt: "Mechanic servicing a car engine",
               href: "#services"
             },
             {
               title: "Leasingrückgabe Beratung",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg?_wi=2",
-              imageAlt: "Leasingrückgabe Fahrzeugcheck",
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-man-valet-holding-key_23-2149901404.jpg",
+              imageAlt: "High angle man and valet holding key",
               href: "#services"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg?_wi=2",
-              imageAlt: "Gebrauchtwagencheck Besichtigung",
+              imageSrc: "https://img.b2bpic.net/free-photo/handsome-man-checking-car_23-2148332952.jpg",
+              imageAlt: "Handsome man checking a car",
               href: "#services"
             }
           ]}
@@ -160,29 +158,29 @@ export default function HomePage() {
               name: "Michael S.",
               role: "Autofahrer aus Düsseldorf",
               quote: "Nach meinem Auffahrunfall hat Herr Willemsen alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert.",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/contact.jpg?_wi=1",
-              imageAlt: "Kundenstimme Unfallgutachten Michael S."
+              imageSrc: "https://img.b2bpic.net/free-photo/customer-showroom-haggling-with-car-salesperson-price_482257-124105.jpg",
+              imageAlt: "Customer in showroom haggling with car salesperson over price"
             },
             {
               name: "Thomas B.",
               role: "Leasingnehmer",
               quote: "Dank der Leasingrückgabe-Begutachtung der WM Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg?_wi=3",
-              imageAlt: "Kundenstimme Leasingrückgabe Thomas B."
+              imageSrc: "https://img.b2bpic.net/free-photo/handsome-smiling-bearded-businessman-white-shirt-speaking-by-phone-standing-near-his-car-outdoors-streets-city-near-modern-office-center_496169-523.jpg",
+              imageAlt: "Handsome, smiling, bearded businessman in white shirt, speaking by phone and standing near his car outdoors on the stree"
             },
             {
               name: "Dr. Andreas K.",
               role: "Oldtimer-Sammler",
               quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell.",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg?_wi=3",
-              imageAlt: "Kundenstimme Oldtimergutachten Dr. Andreas K."
+              imageSrc: "https://img.b2bpic.net/free-photo/stylish-bearded-male-dressed-brown-leather-jacket-sits-wheel-tuned-retro-car-with-open-door_613910-19234.jpg",
+              imageAlt: "Stylish bearded male dressed in brown leather jacket sits behind the wheel of a tuned retro car with open door."
             },
             {
               name: "Sabine M.",
               role: "Gebrauchtwagenkäuferin",
               quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die WM Gutachtenzentrale!",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg?_wi=3",
-              imageAlt: "Kundenstimme Gebrauchtwagencheck Sabine M."
+              imageSrc: "https://img.b2bpic.net/free-photo/two-stylish-women-car-salon_1157-20851.jpg",
+              imageAlt: "Two stylish women in a car salon"
             }
           ]}
         />
@@ -233,16 +231,16 @@ export default function HomePage() {
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           images={[
             {
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/contact.jpg?_wi=2",
-              imageAlt: "Kontakt WM Gutachtenzentrale Düsseldorf"
+              imageSrc: "https://img.b2bpic.net/free-photo/building-garage-door_1150-10767.jpg",
+              imageAlt: "building and garage door"
             },
             {
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=4",
-              imageAlt: "Unfallaufnahme Vor-Ort-Service"
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-people-looking-car_23-2150171225.jpg",
+              imageAlt: "Front view people looking at car"
             },
             {
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/money.jpg",
-              imageAlt: "Kostenvoranschlag und Schadenregulierung"
+              imageSrc: "https://img.b2bpic.net/free-photo/metallic-key-still-life_23-2151011256.jpg",
+              imageAlt: "Metallic key still life"
             }
           ]}
           sendingText="Wird gesendet..."
