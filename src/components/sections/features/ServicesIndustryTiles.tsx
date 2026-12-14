@@ -111,7 +111,7 @@ const FlipCard = ({ item, index, linkText, reduce }: FlipCardProps) => {
                 <path d="M8 2.5v11M2.5 8h11" />
               </svg>
             </div>
-            {item.imageSrc && (
+            {item.imageSrc ? (
               <div className="relative aspect-square w-[45%] overflow-hidden">
                 <MotionMedia
                   src={item.imageSrc}
@@ -131,6 +131,10 @@ const FlipCard = ({ item, index, linkText, reduce }: FlipCardProps) => {
                     />
                   ))}
                 </div>
+              </div>
+            ) : (
+              <div className="flex size-16 items-center justify-center rounded-2xl bg-accent/15 border border-accent/30 text-accent font-mono text-xl font-bold shadow-inner my-2">
+                0{index + 1}
               </div>
             )}
             <h3 className="max-w-[16rem] text-balance text-[length:var(--text-body-lg)] font-medium leading-[1.2] tracking-[-0.04em] [overflow-wrap:anywhere]">{item.title}</h3>

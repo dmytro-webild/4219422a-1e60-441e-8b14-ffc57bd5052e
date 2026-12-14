@@ -22,7 +22,7 @@ export default function HomePage() {
             text: "Jetzt Gutachten anfordern / 24h Service",
             href: "#contact"
           }}
-          scrollHint="24/7 Notdienst • Tel: 0211 / 20529948"
+          scrollHint="24/7 Notdienst – Tel: 0211 / 20529948"
           introDelay={0.2}
         />
       </div>
@@ -36,7 +36,7 @@ export default function HomePage() {
             href: "#services"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3NTLYHtSu6Ozl7WAhGZokJqyHS9/uploaded-1797272329493-ar6sgxcm.png"
-          imageAlt="Man choosing a car and talking with salesperson"
+          imageAlt="Mark Willemsen - Inhaber & Zertifizierter Kfz-Meister"
         />
       </div>
 
@@ -55,8 +55,6 @@ export default function HomePage() {
                 "Direkte Abrechnung mit dem Versicherungsträger",
                 "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "https://images.pexels.com/photos/37809549/pexels-photo-37809549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=37809549",
-              imageAlt: "Successful arab man wear in striped shirt and sunglasses pose near his white suv car with laptop in hand",
               href: "#contact"
             },
             {
@@ -67,8 +65,6 @@ export default function HomePage() {
                 "Objektive Wertermittlung für An- und Verkauf",
                 "Detaillierte Dokumentation in Wort & Bild"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/aged-russian-retro-sedan-old_1303-318.jpg",
-              imageAlt: "aged russian retro sedan old",
               href: "#contact"
             },
             {
@@ -79,8 +75,6 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://images.pexels.com/photos/18865571/pexels-photo-18865571.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=18865571",
-              imageAlt: "Business man sitting on the back sit of a car using tablet",
               href: "#contact"
             },
             {
@@ -91,8 +85,6 @@ export default function HomePage() {
                 "Kostenfreie Fahrzeugaufnahme & Beweissicherung an unserem Büro",
                 "Kompetente Kaufberatung & Gebrauchtwagencheck vor Ort"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/car-mechanic-using-laptop-while-examining-engine-auto-repair-shop_637285-8652.jpg",
-              imageAlt: "Car mechanic using laptop while examining engine in auto repair shop",
               href: "#contact"
             }
           ]}
@@ -112,48 +104,36 @@ export default function HomePage() {
               title: "Unfallgutachten & Schadensaufnahme",
               category: "Unfallservice",
               description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
-              imageSrc: "https://img.b2bpic.net/free-photo/auto-repair-man-writing-notes-while-his-customer-is-pointing-problematic-spot-vehicle-hood-workshop_637285-7704.jpg",
-              imageAlt: "Auto repair man writing notes while his customer is pointing at problematic spot on vehicle hood in a workshop",
               href: "#contact"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
               category: "Wertanalyse",
               description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
-              imageSrc: "https://images.pexels.com/photos/9544278/pexels-photo-9544278.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=9544278",
-              imageAlt: "Headlight lamp car",
               href: "#contact"
             },
             {
               title: "Yacht- & Bootsgutachten",
               category: "Maritim",
               description: "Fachgerechte Bewertung von Sportbooten, Motoryachten & Schiffen in NRW.",
-              imageSrc: "https://img.b2bpic.net/free-photo/view-luxurious-cruise-ship_23-2150785124.jpg",
-              imageAlt: "View of luxurious cruise ship",
               href: "#contact"
             },
             {
               title: "Technisches Gutachten & Beweissicherung",
               category: "Technikcheck",
               description: "Gerichtsfeste Ursachenanalyse bei Motorschäden & Aggregatmängeln.",
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1334.jpg",
-              imageAlt: "Mechanic using laptop while servicing a car engine",
               href: "#contact"
             },
             {
               title: "Leasingrückgabe Begutachtung",
               category: "Kostenersparnis",
               description: "Schutz vor überhöhten Minderwert-Forderungen der Leasinggesellschaft.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-doctor-eye-working_23-2148920069.jpg",
-              imageAlt: "Close up doctor eye working",
               href: "#contact"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
               category: "Kaufberatung",
               description: "Unabhängige Kaufprüfung vor Ort zur Vermeidung von verdeckten Schäden.",
-              imageSrc: "https://img.b2bpic.net/free-photo/business-man-choosing-car-car-salon_1303-26816.jpg",
-              imageAlt: "Business man choosing a car in a car salon",
               href: "#contact"
             }
           ]}
@@ -233,20 +213,6 @@ export default function HomePage() {
           title="Jetzt Gutachten anfordern oder 24h Service nutzen"
           submitText="Anfrage kostenfrei absenden"
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
-          images={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/engineer-checking-car-performance_482257-81473.jpg",
-              imageAlt: "Engineer checking car performance"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-working-laptop_1170-1629.jpg",
-              imageAlt: "Mechanic working on laptop"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-smiley-man-holding-paper_23-2150171318.jpg",
-              imageAlt: "Front view smiley man holding paper"
-            }
-          ]}
           sendingText="Wird gesendet..."
           errorText="Fehler beim Senden. Bitte erneut versuchen."
           labels={{
