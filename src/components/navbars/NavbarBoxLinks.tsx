@@ -32,7 +32,7 @@ const DEFAULT_ITEMS: NavItem[] = [
 ];
 
 const NavbarBoxLinks = ({
-  brand = "WM Gutachtenzentrale",
+  brand = "MW Gutachtenzentrale",
   logoSrc,
   email = "info@gutachtenzentrale-nrw.de",
   phone = "0211 / 20529948",

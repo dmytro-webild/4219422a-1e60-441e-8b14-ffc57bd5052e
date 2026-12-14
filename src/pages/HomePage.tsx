@@ -11,7 +11,7 @@ export default function HomePage() {
   return (
     <>
       <LoaderHairlineColumns
-        brand="WM Gutachtenzentrale"
+        brand="MW Gutachtenzentrale"
       />
 
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
@@ -30,7 +30,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutIntroStatement" data-webild-section-id="AboutIntroStatement-1" data-section="about">
         <AboutIntroStatement
           label="Über uns"
-          title="Mit über einem Jahrzehnt Berufserfahrung und zertifizierter Expertise schützt die WM Gutachtenzentrale Ihre Werte und Rechte."
+          title="Mit über einem Jahrzehnt Berufserfahrung und zertifizierter Expertise schützt die MW Gutachtenzentrale Ihre Werte und Rechte."
           button={{
             text: "Unsere Leistungen",
             href: "#services"
@@ -169,30 +169,22 @@ export default function HomePage() {
             {
               name: "Michael S.",
               role: "Autofahrer aus Düsseldorf",
-              quote: "Nach meinem Auffahrunfall hat die WM Gutachtenzentrale alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert.",
-              imageSrc: "https://img.b2bpic.net/free-photo/businessman-standing-auto-salon-smiling-camera_7502-9589.jpg",
-              imageAlt: "Businessman standing at auto salon and smiling on camera"
+              quote: "Nach meinem Auffahrunfall hat die MW Gutachtenzentrale alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert."
             },
             {
               name: "Thomas B.",
               role: "Leasingnehmer",
-              quote: "Dank der Leasingrückgabe-Begutachtung der WM Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!",
-              imageSrc: "https://img.b2bpic.net/free-photo/senior-business-man-talking-phone_1303-23561.jpg",
-              imageAlt: "Senior business man talking on the phone"
+              quote: "Dank der Leasingrückgabe-Begutachtung der MW Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!"
             },
             {
               name: "Dr. Andreas K.",
               role: "Oldtimer-Sammler",
-              quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell.",
-              imageSrc: "https://img.b2bpic.net/free-photo/summertime-holidays-travel_343059-3603.jpg",
-              imageAlt: "Summertime, holidays and travel."
+              quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell."
             },
             {
               name: "Sabine M.",
               role: "Gebrauchtwagenkäuferin",
-              quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die WM Gutachtenzentrale!",
-              imageSrc: "https://img.b2bpic.net/free-photo/confident-woman-posing-front-car_23-2148384979.jpg",
-              imageAlt: "Confident woman posing in front of a car"
+              quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die MW Gutachtenzentrale!"
             }
           ]}
         />
@@ -202,14 +194,14 @@ export default function HomePage() {
         <FaqGlyphRows
           label="Häufige Fragen"
           title="Antworten zu unseren Kfz-Gutachten"
-          description="Wichtige Fakten zu Kosten, Abwicklung, Vor-Ort-Terminen und der 24h-Erreichbarkeit der WM Gutachtenzentrale."
+          description="Wichtige Fakten zu Kosten, Abwicklung, Vor-Ort-Terminen und der 24h-Erreichbarkeit der MW Gutachtenzentrale."
           button={{
             text: "Frage stellen / Anrufen",
             href: "tel:021120529948"
           }}
           items={[
             {
-              title: "Was zeichnet die WM Gutachtenzentrale aus?",
+              title: "Was zeichnet die MW Gutachtenzentrale aus?",
               description: "Wir arbeiten stets kundenorientiert, transparent und unabhängig. Unsere erstellten Gutachten sind prozesssicher und gerichtsfest. Wir sind 24 Stunden am Tag erreichbar – auch an Wochenenden und Feiertagen – und kommen direkt zu Ihrem Standort."
             },
             {
@@ -225,7 +217,7 @@ export default function HomePage() {
               description: "Wir begutachten Ihr Leasingfahrzeug vor der Abgabe an den Händler. Wir stellen fest, welche Schäden über normale Gebrauchsspuren hinausgehen, und geben Ihnen wirtschaftliche Reparaturempfehlungen."
             },
             {
-              title: "Was leistet die WM Gutachtenzentrale beim Gebrauchtwagenkauf?",
+              title: "Was leistet die MW Gutachtenzentrale beim Gebrauchtwagenkauf?",
               description: "Wir begleiten Sie zum Besichtigungstermin und prüfen das Fahrzeug gründlich auf verdeckte Vorschäden, Lackdichte, Tachostand und Zustand aller wesentlichen Komponenten."
             },
             {

@@ -1,34 +1,29 @@
-import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "motion/react";
+import { useEffect, useState } from "react";
+import { AnimatePresence, motion, useMotionValue, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
-import CoverflowTeam from "@/components/library/scenes/team/CoverflowTeam";
 import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 import HydraGlyph from "@/components/kit/HydraGlyph";
-import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Testimonial = { name: string; role?: string; quote: string; imageSrc: string; imageAlt?: string };
+type Testimonial = { name: string; role?: string; quote: string; imageSrc?: string; imageAlt?: string };
 
 type TestimonialDeepCoverflowProps = {
   label?: string;
   title?: string;
   description?: string;
   items?: Testimonial[];
-  angle?: number;
   ariaLabel?: string;
   className?: string;
 };
 
-const photo = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&w=800`;
-
 const defaultItems: Testimonial[] = [
-  { name: "Mara Lind", role: "Facilities director", quote: "Our plant now runs on its own roof for most of the year, and the bills finally make sense.", imageSrc: photo(8727530) },
-  { name: "Jonas Holm", role: "Head of operations", quote: "They built the battery park around our peak hours. We have not lost a shift to the grid since.", imageSrc: photo(19456417) },
-  { name: "Lucia Ferreira", role: "Sustainability lead", quote: "Clear numbers from day one, and reports our board actually reads.", imageSrc: photo(17981389) },
-  { name: "Daniel Okafor", role: "Site manager", quote: "From survey to first power in four months, with one contact the whole way.", imageSrc: photo(12311564) },
+  { name: "Mara Lind", role: "Facilities director", quote: "Our plant now runs on its own roof for most of the year, and the bills finally make sense." },
+  { name: "Jonas Holm", role: "Head of operations", quote: "They built the battery park around our peak hours. We have not lost a shift to the grid since." },
+  { name: "Lucia Ferreira", role: "Sustainability lead", quote: "Clear numbers from day one, and reports our board actually reads." },
+  { name: "Daniel Okafor", role: "Site manager", quote: "From survey to first power in four months, with one contact the whole way." },
 ];
 
 const Arrow = ({ dir, onClick, label }: { dir: -1 | 1; onClick: () => void; label: string }) => (
@@ -36,7 +31,7 @@ const Arrow = ({ dir, onClick, label }: { dir: -1 | 1; onClick: () => void; labe
     type="button"
     aria-label={label}
     onClick={onClick}
-    className="flex size-[3rem] shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground ring-1 ring-transparent transition-[background-color,color,box-shadow] duration-300 hover:bg-deep hover:text-accent hover:ring-accent focus-visible:bg-deep focus-visible:text-accent focus-visible:ring-accent focus-visible:outline-none"
+    className="flex size-[2.75rem] shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground ring-1 ring-transparent transition-[background-color,color,box-shadow] duration-300 hover:bg-deep hover:text-accent hover:ring-accent focus-visible:bg-deep focus-visible:text-accent focus-visible:ring-accent focus-visible:outline-none"
   >
     <svg viewBox="0 0 16 16" aria-hidden="true" className={cn("size-[1rem]", dir < 0 && "rotate-180")} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
       <path d="M3 8h10M9 4l4 4-4 4" />
@@ -49,7 +44,6 @@ const TestimonialDeepCoverflow = ({
   title = "What our partners say",
   description = "Plant managers and energy leads on running their sites with us.",
   items = defaultItems,
-  angle = 34,
   ariaLabel,
   className,
 }: TestimonialDeepCoverflowProps) => {
@@ -59,11 +53,7 @@ const TestimonialDeepCoverflow = ({
   const count = list.length;
   const [active, setActive] = useState(0);
   const index = useMotionValue(0);
-  const spring = useSpring(index, { stiffness: 120, damping: 22, mass: 0.8 });
   const loop = count > 2;
-  const flow = useTransform(spring, (v) => (loop ? v : count > 1 ? v / (count - 1) : 0.5));
-  const turn = useTransform(spring, (v) => v * 90);
-  const drag = useRef<{ x: number; moved: boolean } | null>(null);
 
   useEffect(() => {
     index.set(active);
@@ -74,26 +64,6 @@ const TestimonialDeepCoverflow = ({
   const shown = ((active % count) + count) % count;
   const current = list[shown];
   const go = (dir: number) => setActive((a) => (loop ? a + dir : Math.min(count - 1, Math.max(0, a + dir))));
-
-  const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
-    drag.current = { x: e.clientX, moved: false };
-  };
-  const onPointerUp = (e: PointerEvent<HTMLDivElement>) => {
-    const start = drag.current;
-    drag.current = null;
-    if (!start) return;
-    const dx = e.clientX - start.x;
-    if (Math.abs(dx) > 40) {
-      go(dx < 0 ? 1 : -1);
-      return;
-    }
-    const rect = e.currentTarget.getBoundingClientRect();
-    const rel = (e.clientX - rect.left) / rect.width;
-    if (rel < 0.38) go(-1);
-    else if (rel > 0.62) go(1);
-  };
-
-  const cards = list.map((item) => ({ imageSrc: item.imageSrc, imageAlt: item.imageAlt ?? item.name }));
 
   return (
     <section
@@ -146,82 +116,66 @@ const TestimonialDeepCoverflow = ({
         )}
       </div>
 
-      <div
-        onPointerDown={onPointerDown}
-        onPointerUp={onPointerUp}
-        onPointerCancel={() => (drag.current = null)}
-        className="mx-auto mt-[clamp(1.5rem,3vw,3rem)] w-[var(--container)] cursor-grab touch-pan-y select-none active:cursor-grabbing"
-      >
-        {reduce ? (
-          <div className="mx-auto aspect-[3/4] h-[clamp(14rem,40vw,26rem)] overflow-hidden rounded-[var(--radius-card)] bg-card">
-            <Media src={current.imageSrc} alt={current.imageAlt ?? current.name} draggable={false} loading="lazy" decoding="async" className="size-full object-cover" />
-          </div>
-        ) : (
-          <CoverflowTeam
-            angle={angle}
-            items={cards}
-            flowProgress={flow}
-            flowStep={64}
-            flowLoop={loop}
-            className="h-[clamp(14rem,40vw,26rem)]"
-            stageClassName="aspect-[3/4] h-full"
-            cardClassName="rounded-[var(--radius-card)] bg-card"
-            imageFrameClassName="rounded-none"
-          />
-        )}
-      </div>
-
-      <div className="mx-auto mt-[clamp(1.5rem,3vw,2.5rem)] flex w-[var(--container)] flex-col gap-[clamp(1.25rem,2.4vw,2rem)] lg:flex-row lg:items-start lg:justify-center">
-        <div className="flex min-w-0 items-start gap-[clamp(1rem,2.4vw,2rem)] lg:max-w-[44rem] lg:flex-1">
-          <motion.div style={reduce ? undefined : { rotate: turn }} className="shrink-0">
-            <HydraGlyph variant="ring" className="size-[2.75rem] lg:size-[3.5rem]" />
-          </motion.div>
-          <div aria-live="polite" className="grid min-w-0 flex-1">
-            {list.map((item, i) => (
-              <div key={i} aria-hidden="true" className="invisible col-start-1 row-start-1 flex flex-col gap-[1rem]">
-                <p className="text-balance text-[length:var(--text-body-lg)] leading-[1.35] tracking-[-0.02em] [font-family:var(--font-heading)] [overflow-wrap:anywhere]">{`“${item.quote}”`}</p>
-                <div className="flex flex-col gap-[0.375rem]">
-                  <p className="text-[length:var(--text-body)] font-medium leading-[1.3]">{item.name}</p>
-                  {item.role && <p className="text-[length:var(--text-small)] leading-[1.4]">{item.role}</p>}
-                </div>
-              </div>
+      <div className="mx-auto mt-[clamp(2rem,4vw,3.5rem)] flex w-[var(--container)] max-w-[46rem] flex-col gap-6 rounded-[var(--radius-card)] bg-card p-6 sm:p-10 border border-border/80 shadow-xl relative overflow-hidden">
+        <div className="flex items-center justify-between gap-4">
+          <div className="flex items-center gap-1 text-amber-400">
+            {[...Array(5)].map((_, i) => (
+              <svg key={i} className="size-5 fill-current" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
             ))}
-            <AnimatePresence mode="wait" initial={false}>
-              <motion.figure key={active} initial="hidden" animate="shown" exit="gone" className="col-start-1 row-start-1 flex flex-col gap-[1rem]">
-                <div className="-mb-[0.15em] overflow-hidden pb-[0.15em]">
-                  <motion.blockquote
-                    variants={{
-                      hidden: { y: reduce ? 0 : "110%" },
-                      shown: { y: 0, transition: { duration: reduce ? 0 : kit.base, ease: kit.ease } },
-                      gone: { y: reduce ? 0 : "-110%", transition: { duration: reduce ? 0 : kit.fast, ease: kit.easeInOut } },
-                    }}
-                    className="text-balance text-[length:var(--text-body-lg)] leading-[1.35] tracking-[-0.02em] [font-family:var(--font-heading)] [overflow-wrap:anywhere]"
-                  >
-                    <p>{`“${current.quote}”`}</p>
-                  </motion.blockquote>
-                </div>
-                <div className="-mb-[0.15em] overflow-hidden pb-[0.15em]">
-                  <motion.figcaption
-                    variants={{
-                      hidden: { y: reduce ? 0 : "110%" },
-                      shown: { y: 0, transition: { duration: reduce ? 0 : kit.base, ease: kit.ease, delay: reduce ? 0 : 0.08 } },
-                      gone: { y: reduce ? 0 : "-110%", transition: { duration: reduce ? 0 : kit.fast, ease: kit.easeInOut } },
-                    }}
-                    className="flex flex-col gap-[0.375rem]"
-                  >
-                    <p className="text-[length:var(--text-body)] font-medium leading-[1.3]">{current.name}</p>
-                    {current.role && <p className="text-[length:var(--text-small)] leading-[1.4] text-muted-foreground">{current.role}</p>}
-                  </motion.figcaption>
-                </div>
-              </motion.figure>
-            </AnimatePresence>
           </div>
+          <HydraGlyph variant="ring" className="size-[2.25rem] text-accent opacity-80" />
         </div>
+
+        <div aria-live="polite" className="grid min-w-0 w-full py-2">
+          {list.map((item, i) => (
+            <div key={i} aria-hidden="true" className="invisible col-start-1 row-start-1 flex flex-col gap-[1rem]">
+              <p className="text-balance text-[length:var(--text-body-lg)] leading-[1.4] tracking-[-0.01em] [font-family:var(--font-heading)] [overflow-wrap:anywhere]">{`“${item.quote}”`}</p>
+              <div className="flex flex-col gap-[0.25rem]">
+                <p className="text-[length:var(--text-body)] font-semibold leading-[1.3]">{item.name}</p>
+                {item.role && <p className="text-[length:var(--text-small)] leading-[1.4] text-muted-foreground">{item.role}</p>}
+              </div>
+            </div>
+          ))}
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.figure key={active} initial="hidden" animate="shown" exit="gone" className="col-start-1 row-start-1 flex flex-col gap-[1.25rem]">
+              <div className="-mb-[0.15em] overflow-hidden pb-[0.15em]">
+                <motion.blockquote
+                  variants={{
+                    hidden: { y: reduce ? 0 : "110%" },
+                    shown: { y: 0, transition: { duration: reduce ? 0 : kit.base, ease: kit.ease } },
+                    gone: { y: reduce ? 0 : "-110%", transition: { duration: reduce ? 0 : kit.fast, ease: kit.easeInOut } },
+                  }}
+                  className="text-balance text-[length:var(--text-body-lg)] leading-[1.4] tracking-[-0.01em] [font-family:var(--font-heading)] [overflow-wrap:anywhere]"
+                >
+                  <p>{`“${current.quote}”`}</p>
+                </motion.blockquote>
+              </div>
+              <div className="-mb-[0.15em] overflow-hidden pb-[0.15em]">
+                <motion.figcaption
+                  variants={{
+                    hidden: { y: reduce ? 0 : "110%" },
+                    shown: { y: 0, transition: { duration: reduce ? 0 : kit.base, ease: kit.ease, delay: reduce ? 0 : 0.08 } },
+                    gone: { y: reduce ? 0 : "-110%", transition: { duration: reduce ? 0 : kit.fast, ease: kit.easeInOut } },
+                  }}
+                  className="flex flex-col gap-[0.25rem]"
+                >
+                  <p className="text-[length:var(--text-body)] font-semibold leading-[1.3]">{current.name}</p>
+                  {current.role && <p className="text-[length:var(--text-small)] leading-[1.4] text-muted-foreground">{current.role}</p>}
+                </motion.figcaption>
+              </div>
+            </motion.figure>
+          </AnimatePresence>
+        </div>
+
         {count > 1 && (
-          <div className="flex shrink-0 items-center gap-[0.5rem] pl-[calc(2.75rem+clamp(1rem,2.4vw,2rem))] lg:pl-0">
-            <Arrow dir={-1} label="Previous testimonial" onClick={() => go(-1)} />
-            <Arrow dir={1} label="Next testimonial" onClick={() => go(1)} />
-            <p aria-hidden="true" className="ml-[0.75rem] whitespace-nowrap text-[length:var(--text-small)] tabular-nums text-muted-foreground">{`${shown + 1} / ${count}`}</p>
+          <div className="flex items-center justify-between border-t border-border/50 pt-4 mt-2">
+            <p aria-hidden="true" className="text-[length:var(--text-small)] font-mono tabular-nums text-muted-foreground">{`${shown + 1} / ${count}`}</p>
+            <div className="flex items-center gap-[0.5rem]">
+              <Arrow dir={-1} label="Previous testimonial" onClick={() => go(-1)} />
+              <Arrow dir={1} label="Next testimonial" onClick={() => go(1)} />
+            </div>
           </div>
         )}
       </div>
