@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="default" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarBoxLinks
-          brand="GutachtenZentrale NRW"
+          brand="WM Gutachtenzentrale"
           navItems={[
             {
               name: "Über uns",
@@ -18,8 +18,12 @@ export default function Layout() {
               href: "#services"
             },
             {
-              name: "Spezialisierungen",
+              name: "Gutachten",
               href: "#gallery"
+            },
+            {
+              name: "Kundenstimmen",
+              href: "#testimonial"
             },
             {
               name: "Häufige Fragen",
@@ -27,8 +31,8 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Kontakt aufnehmen",
-            href: "#contact"
+            text: "0211 / 20529948",
+            href: "tel:021120529948"
           }}
           introDelay={1.7}
         />
@@ -38,7 +42,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="Bereit für ein fachkundiges Gutachten? Kontaktieren Sie unser unabhängiges Sachverständigenbüro in NRW noch heute."
+          description="WM Gutachtenzentrale – Ihr zertifizierter Kfz Sachverständiger in Düsseldorf & ganz NRW. 24/7 erreichbar unter 0211 / 20529948."
           columns={[
             {
               title: "Navigation",
@@ -56,7 +60,7 @@ export default function Layout() {
                   href: "#services"
                 },
                 {
-                  text: "Spezialisierungen",
+                  text: "Gutachten-Arten",
                   href: "#gallery"
                 },
                 {
@@ -74,6 +78,23 @@ export default function Layout() {
               ]
             },
             {
+              title: "Kontakt & Standort",
+              links: [
+                {
+                  text: "Hoferhofstraße 68a, 40468 Düsseldorf",
+                  href: "#contact"
+                },
+                {
+                  text: "Tel: 0211 / 20529948",
+                  href: "tel:021120529948"
+                },
+                {
+                  text: "info@gutachtenzentrale-nrw.de",
+                  href: "mailto:info@gutachtenzentrale-nrw.de"
+                }
+              ]
+            },
+            {
               title: "Rechtliches",
               links: [
                 {
@@ -83,21 +104,17 @@ export default function Layout() {
                 {
                   text: "Datenschutz",
                   href: "#"
-                },
-                {
-                  text: "AGB",
-                  href: "#"
                 }
               ]
             }
           ]}
-          wordmark="GutachtenZentrale NRW"
+          wordmark="WM Gutachtenzentrale"
           city="Düsseldorf"
           timeZone="Europe/Berlin"
-          copyright="© 2026 GutachtenZentrale NRW. Alle Rechte vorbehalten."
+          copyright="© 2026 WM Gutachtenzentrale – Inhaber Mark Willemsen. Alle Rechte vorbehalten."
           primaryButton={{
-            text: "",
-            href: ""
+            text: "Gutachten anfordern",
+            href: "#contact"
           }}
         />
       </footer>
