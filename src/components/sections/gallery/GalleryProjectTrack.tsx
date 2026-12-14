@@ -13,7 +13,7 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 export type Project = {
   title: string;
-  imageSrc: string;
+  imageSrc?: string;
   imageAlt?: string;
   href?: string;
   category?: string;
@@ -109,31 +109,39 @@ const CategorySwipeCard = ({ item, index, hoverLabel }: { item: Project; index: 
         transition={{ duration: 0.6, ease: kit.ease, delay: index * 0.08 }}
         className="kit-card relative flex flex-col overflow-hidden rounded-[var(--radius-card)] bg-card border border-border/60 shadow-md transition-all duration-300 group-hover:border-accent/60 group-hover:shadow-xl"
       >
-        {/* Card Image Block */}
-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
-          <MotionMedia
-            src={item.imageSrc}
-            alt={item.imageAlt ?? item.title}
-            loading="lazy"
-            decoding="async"
-            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-          />
-          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-deep/90 via-deep/30 to-transparent" />
-
-          {item.category && (
-            <div className="absolute top-3 left-3 z-10 bg-accent px-[0.5rem] py-[0.25rem] text-accent-foreground font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-wider">
-              {item.category}
-            </div>
+        {/* Card Header / Image Block */}
+        <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep border-b border-border/40 p-4 flex flex-col justify-between">
+          {item.imageSrc ? (
+            <>
+              <MotionMedia
+                src={item.imageSrc}
+                alt={item.imageAlt ?? item.title}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+              />
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-deep/90 via-deep/30 to-transparent" />
+            </>
+          ) : (
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-br from-deep via-slate-900 to-deep opacity-90" />
           )}
 
-          <div className="absolute top-3 right-3 z-10 flex size-[2.25rem] items-center justify-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110">
-            <svg className="size-[0.875rem] transform transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-            </svg>
+          <div className="relative z-10 flex items-center justify-between w-full">
+            {item.category ? (
+              <div className="bg-accent px-[0.5rem] py-[0.25rem] text-accent-foreground font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-wider rounded-sm">
+                {item.category}
+              </div>
+            ) : <div />}
+
+            <div className="flex size-[2.25rem] items-center justify-center rounded-full bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-110 shadow-sm">
+              <svg className="size-[0.875rem] transform transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </div>
           </div>
 
-          <div className="absolute bottom-3 left-4 right-4 z-10">
-            <span className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] text-slate-300 uppercase tracking-wider">
+          <div className="relative z-10 mt-auto pt-4">
+            <span className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] text-accent/80 uppercase tracking-wider font-bold">
               Kategorie 0{index + 1}
             </span>
             <h3 className="text-[length:var(--text-body-lg)] font-medium font-[family-name:var(--font-heading)] text-white leading-[1.2] mt-0.5">

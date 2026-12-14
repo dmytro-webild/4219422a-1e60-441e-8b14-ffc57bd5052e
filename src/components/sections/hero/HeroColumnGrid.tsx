@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import { motion } from "motion/react";
 import MirrorStage from "@/components/showcase/MirrorStage";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
-import { createModernCar } from "@/components/models/ModernCar";
+import { createOldtimerCar } from "@/components/models/OldtimerCar";
 
 type Cta = { text: string; href?: string };
 
@@ -24,19 +24,19 @@ const HeroColumnGrid = ({
   title = "MW Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW",
   description = "Zertifizierte Kfz-Unfallgutachten, Wertgutachten, Leasingrückgabe & Beweissicherung. Neutral, unabhängig und rund um die Uhr erreichbar.",
   primaryButton = { text: "Jetzt Gutachten anfordern / 24h Service", href: "#contact" },
-  scrollHint = "24/7 Notdienst • Tel: 0211 / 20529948",
+  scrollHint = "24/7 Notdienst – Tel: 0211 / 20529948",
   introDelay = 0,
   ariaLabel = "Hero section mit 3D Fahrzeug",
   className = "",
 }: HeroColumnGridProps) => {
-  const modernCarModel = useMemo(() => createModernCar(), []);
+  const oldtimerCarModel = useMemo(() => createOldtimerCar(), []);
 
   return (
     <section aria-label={ariaLabel} className={`relative min-h-[95svh] lg:min-h-svh w-full bg-deep text-white overflow-hidden flex flex-col justify-between pt-[7.5rem] pb-[2.5rem] ${className}`}>
       {/* 3D Mirror Stage background */}
       <div className="absolute inset-0 z-0">
         <MirrorStage
-          model={modernCarModel}
+          model={oldtimerCarModel}
           title="MW GUTACHTENZENTRALE"
           glow="#2563eb"
           angle={-25}
@@ -60,16 +60,6 @@ const HeroColumnGrid = ({
 
       {/* Hero Foreground Content */}
       <div className="relative z-10 mx-auto w-full max-w-[var(--max-w)] px-4 my-auto flex flex-col items-center text-center">
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: EASE_OUT, delay: introDelay }}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/40 text-accent font-mono text-xs uppercase font-semibold tracking-wider mb-6 backdrop-blur-md"
-        >
-          <span className="w-2 h-2 rounded-full bg-accent animate-ping" />
-          <span>Zertifiziertes Kfz-Sachverständigenbüro • Düsseldorf & NRW</span>
-        </motion.div>
-
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -116,27 +106,8 @@ const HeroColumnGrid = ({
         transition={{ duration: 0.9, ease: EASE_OUT, delay: introDelay + 0.4 }}
         className="relative z-10 mx-auto w-full max-w-[var(--max-w)] px-4 mt-8"
       >
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 pt-6 border-t border-white/10 text-xs font-mono text-slate-300">
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400" />
-            <span>100% Neutral & Unabhängig</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400" />
-            <span>Kostenlos für Geschädigte</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400" />
-            <span>Vor-Ort Service in ganz NRW</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400" />
-            <span>Fertigstellung in 24h</span>
-          </div>
-        </div>
-
         {scrollHint && (
-          <p className="mt-4 text-center font-mono text-xs uppercase tracking-wider text-accent font-semibold">
+          <p className="text-center font-mono text-xs uppercase tracking-wider text-accent font-semibold">
             {scrollHint}
           </p>
         )}
