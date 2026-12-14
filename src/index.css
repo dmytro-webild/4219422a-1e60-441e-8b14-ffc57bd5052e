@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #06100d;
-  --primary-cta-text: #f2f5f4;
-  --secondary-cta: #e3ebe8;
-  --secondary-cta-text: #06100d;
-  --background-accent: #a8f0e4;
+  --primary-cta: #0a192f;
+  --primary-cta-text: #f8fafc;
+  --secondary-cta: #e2e8f0;
+  --secondary-cta-text: #0a192f;
+  --background-accent: #2563eb;
 
-  --background: #f2f5f4;
-  --foreground: #06100d;
-  --card: #e3ebe8;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card: #e2e8f0;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e3ebe8;
-  --muted-foreground: #465853;
+  --muted: #e2e8f0;
+  --muted-foreground: #475569;
   --accent: var(--background-accent);
-  --accent-foreground: #072b22;
-  --deep: #072b22;
-  --deep-foreground: #a8f0e4;
+  --accent-foreground: #ffffff;
+  --deep: #0a192f;
+  --deep-foreground: #f8fafc;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #d0dad6;
-  --input: #b8c6c0;
+  --border: #cbd5e1;
+  --input: #94a3b8;
   --ring: var(--primary-cta);
-  --tint-1: #0b3328;
-  --tint-2: #d1f3ed;
-  --tint-3: #dcf3ef;
+  --tint-1: #0f213d;
+  --tint-2: #dbeafe;
+  --tint-3: #eff6ff;
 
   --font-heading: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -366,12 +366,12 @@
   --card-foreground: var(--deep-foreground);
   --primary: var(--deep-foreground);
   --primary-foreground: var(--deep);
-  --secondary: #e3ebe8;
+  --secondary: #1e293b;
   --secondary-foreground: var(--deep-foreground);
-  --muted: #e3ebe8;
-  --muted-foreground: #465853;
-  --border: #d0dad6;
-  --input: #b8c6c0;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --border: #1e293b;
+  --input: #334155;
   --ring: var(--deep-foreground);
   background-color: var(--background);
   color: var(--foreground);
