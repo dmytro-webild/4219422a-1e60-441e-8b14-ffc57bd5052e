@@ -16,8 +16,8 @@ type ImageScrollParallaxProps = {
 };
 
 const ImageScrollParallax = ({
-  imageSrc = "photo://professional car appraiser inspecting modern vehicle in workshop",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/medium-shot-man-woman-talking_23-2150171287.jpg",
+  imageAlt = "Medium shot man and woman talking",
   strength = 0.15,
   className = "",
 }: ImageScrollParallaxProps) => {
