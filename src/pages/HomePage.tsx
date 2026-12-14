@@ -79,7 +79,7 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/business-man-sitting-back-sit-car-using-tablet_1303-24078.jpg",
+              imageSrc: "https://images.pexels.com/photos/7144174/pexels-photo-7144174.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7144174",
               imageAlt: "Business man sitting on the back sit of a car using tablet",
               href: "#contact"
             },
