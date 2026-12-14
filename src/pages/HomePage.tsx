@@ -55,7 +55,7 @@ export default function HomePage() {
                 "Direkte Abrechnung mit dem Versicherungsträger",
                 "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/successful-arab-man-wear-striped-shirt-sunglasses-pose-near-his-white-suv-car-with-laptop-hand_627829-4293.jpg",
+              imageSrc: "https://images.pexels.com/photos/37809549/pexels-photo-37809549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=37809549",
               imageAlt: "Successful arab man wear in striped shirt and sunglasses pose near his white suv car with laptop in hand",
               href: "#contact"
             },
@@ -120,7 +120,7 @@ export default function HomePage() {
               title: "Oldtimer & Klassiker Wertgutachten",
               category: "Wertanalyse",
               description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_74190-285.jpg",
+              imageSrc: "https://images.pexels.com/photos/9544278/pexels-photo-9544278.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=9544278",
               imageAlt: "Headlight lamp car",
               href: "#contact"
             },
