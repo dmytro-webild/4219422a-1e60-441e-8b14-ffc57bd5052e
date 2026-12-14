@@ -45,8 +45,8 @@ const DEFAULT_ITEMS: Project[] = [
     title: "Oldtimer & Klassiker Wertgutachten",
     category: "Wertanalyse",
     description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
-    imageSrc: "https://img.b2bpic.net/free-photo/retro-car-parked-grass_158595-1889.jpg",
-    imageAlt: "vintage classic car in showroom for expert valuation",
+    imageSrc: "https://img.b2bpic.net/free-photo/auto-repairmen-examining-undercarriage-car-workshop_637285-7634.jpg",
+    imageAlt: "Auto repairmen examining undercarriage of a car in a workshop",
     href: "#contact",
   },
   {
