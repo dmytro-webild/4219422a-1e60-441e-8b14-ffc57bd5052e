@@ -11,19 +11,20 @@ export default function HomePage() {
   return (
     <>
       <LoaderHairlineColumns
-        brand="©GutachtenZentrale NRW"
+        brand="©WM Gutachtenzentrale"
       />
 
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
         <HeroColumnGrid
-          title="Unabhängige Gutachten für Ihre Immobilie"
-          description="Ihr sachkundiger Partner für Wertermittlung und Baugutachten in NRW."
+          title="WM Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW"
+          description="Zertifizierte Kfz-Unfallgutachten, Wertgutachten, Leasingrückgabe & Beweissicherung. Neutral, unabhängig und rund um die Uhr erreichbar."
           primaryButton={{
-            text: "Leistungen ansehen",
-            href: "#services"
+            text: "Gutachten anfordern",
+            href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/circle-from-drafts-construction-tools_23-2147831905.jpg"
-          imageAlt="construction tools and blueprints on desk"
+          scrollHint="24/7 Notdienst • Tel: 0211 / 20529948"
+          imageSrc="https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg"
+          imageAlt="WM Gutachtenzentrale Schadensaufnahme und Kfz Gutachten"
           introDelay={1.7}
         />
       </div>
@@ -31,67 +32,69 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutIntroStatement" data-webild-section-id="AboutIntroStatement-1" data-section="about">
         <AboutIntroStatement
           label="Über uns"
-          title="Präzision und Unabhängigkeit bilden das Fundament jedes rechtssicheren Gutachtens, das unser erfahrenes Gutachterbüro in NRW für Sie erstellt."
+          title="Mit über einem Jahrzehnt Berufserfahrung und zertifizierter Expertise schützt Mark Willemsen & die WM Gutachtenzentrale Ihre Werte und Rechte."
           button={{
-            text: "Mehr erfahren",
+            text: "Unsere Leistungen",
             href: "#services"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/white-paper-with-stationeries-wooden-backdrop_23-2147885710.jpg"
-          imageAlt="White paper with stationeries on wooden backdrop"
+          imageSrc="https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg"
+          imageAlt="Kfz Meister und Sachverständiger Mark Willemsen bei der Inspektion"
         />
       </div>
 
       <div id="services" data-webild-section="ServicesIndustryTiles" data-webild-section-id="ServicesIndustryTiles-1" data-section="services">
         <ServicesIndustryTiles
-          title="Fundierte Expertise für Ihr Projekt"
-          linkText="Jetzt anfragen"
+          label="Unsere Spezialisierungen"
+          title="Prozesssichere Gutachten für Privat- & Geschäftskunden"
+          description="Ob unverschuldeter Unfall, Wertgutachten für Oldtimer oder Leasingrückgabe – wir sind schnell vor Ort in Düsseldorf und ganz Nordrhein-Westfalen."
+          linkText="Gutachten anfragen"
           items={[
             {
-              title: "Immobilien Wert",
-              description: "Marktgerechte Wertermittlung für Ihr Objekt.",
+              title: "Kfz-Unfallgutachten",
+              description: "Exakte und neutrale Feststellung aller Unfallschäden zur Wahrung Ihrer Ansprüche.",
               facts: [
-                "Verkehrswert nach ImmoWertV",
-                "Für Kauf und Verkauf",
-                "Rechtssichere Berichte"
+                "Für Geschädigte zu 100% kostenfrei (zahlt gegnerische Versicherung)",
+                "Direkte Abrechnung mit dem Versicherungsträger",
+                "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-blank-clipboard-keyboard-blueprint_23-2148183049.jpg",
-              imageAlt: "Top view of blank clipboard and keyboard over blueprint",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg",
+              imageAlt: "Kfz-Unfallgutachten Schadensaufnahme",
               href: "#contact"
             },
             {
-              title: "Bauschaden Analyse",
-              description: "Präzise Erfassung aller Mängel am Gebäude.",
+              title: "Wertgutachten & Oldtimer",
+              description: "Verlässliche Markt- und Wiederbeschaffungswertanalyse für Klassiker & Exoten.",
               facts: [
-                "Ursachen von Feuchte",
-                "Risse und Baumängel",
-                "Dokumentation für Gericht"
+                "Oldtimer- und Youngtimer-Einstufungen für Versicherungen",
+                "Objektive Wertermittlung für An- und Verkauf",
+                "Detaillierte Dokumentation in Wort & Bild"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/view-steel-hammer-with-other-construction-elements-tools_23-2150576380.jpg",
-              imageAlt: "View of steel hammer with other construction elements and tools",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg",
+              imageAlt: "Oldtimer und KFZ Wertgutachten",
               href: "#contact"
             },
             {
-              title: "Energie Beratung",
-              description: "Konzepte zur Senkung der Energiekosten.",
+              title: "Leasingrückgabe & Zustandsbericht",
+              description: "Vermeiden Sie hohe Nachzahlungen bei der Fahrzeugrückgabe an den Leasinggeber.",
               facts: [
-                "Effizienz im Gebäude",
-                "Einsparpotenziale nutzen",
-                "Förderfähige Beratung"
+                "Unabhängige Untersuchung aller Karosserie- & Technikmängel",
+                "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
+                "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/photovoltaics-plant-researchers-doing-meeting-looking-chroma-key-monitor_482257-119762.jpg",
-              imageAlt: "Photovoltaics plant researchers doing meeting looking at chroma key monitor",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg",
+              imageAlt: "Leasingrückgabe Gutachten und Schlüsselprüfung",
               href: "#contact"
             },
             {
-              title: "Kaufberatung Bau",
-              description: "Unabhängige Prüfung vor dem Hauskauf.",
+              title: "Technisches Gutachten & Beweissicherung",
+              description: "Aufklärung von Schadensursachen und kostenlose Beweissicherung bei Unfallunclaritäten.",
               facts: [
-                "Prüfung der Bausubstanz",
-                "Schutz vor Fehlkäufen",
-                "Klare Einschätzung"
+                "Analyse von Motorschäden, Getriebemängeln & Aggregaten",
+                "Kostenfreie Fahrzeugaufnahme & Beweissicherung an unserem Büro",
+                "Kompetente Kaufberatung & Gebrauchtwagencheck vor Ort"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/elevated-view-green-cutting-mat-stationeries-yellow-background_23-2147879748.jpg",
-              imageAlt: "Elevated view of green cutting mat and stationeries on yellow background",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/motor.jpg",
+              imageAlt: "Technisches Gutachten Motor und Baugruppen",
               href: "#contact"
             }
           ]}
@@ -100,47 +103,47 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryProjectTrack" data-webild-section-id="GalleryProjectTrack-1" data-section="gallery" data-scene>
         <GalleryProjectTrack
-          title="Unsere Fachgebiete"
-          hoverLabel="Details ansehen"
+          title="Gutachten-Kategorien im Überblick"
+          hoverLabel="Mehr erfahren"
           button={{
-            text: "Alle Leistungen",
-            href: "#services"
+            text: "Jetzt Kontakt aufnehmen",
+            href: "#contact"
           }}
           items={[
             {
-              title: "Wohngebäude",
-              imageSrc: "https://img.b2bpic.net/free-photo/3d-house-model-with-modern-architecture_23-2151004053.jpg",
-              imageAlt: "3d house model with modern architecture",
+              title: "Unfallgutachten & Schadensaufnahme",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg",
+              imageAlt: "Unfallgutachten Schadensaufnahme",
               href: "#services"
             },
             {
-              title: "Gewerbeobjekte",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-modern-office-buildings_1359-911.jpg",
-              imageAlt: "Close-Up Of Modern Office Buildings",
+              title: "Oldtimer & Klassiker Wertgutachten",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg",
+              imageAlt: "Oldtimer Gutachten",
               href: "#services"
             },
             {
-              title: "Baugutachten",
-              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-woman-writing-clipboard_482257-120882.jpg",
-              imageAlt: "desk with laptop and stationery",
+              title: "Yacht- & Bootsgutachten",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/bootsgutachten.jpg",
+              imageAlt: "Bootsgutachten und Yachtbewertung",
               href: "#services"
             },
             {
-              title: "Energieberatung",
-              imageSrc: "https://img.b2bpic.net/free-photo/yellow-background-with-house-lizard_23-2148183434.jpg",
-              imageAlt: "Yellow background with house and lizard",
+              title: "Technisches Gutachten & Mängelanalyse",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/motor.jpg",
+              imageAlt: "Technisches Gutachten",
               href: "#services"
             },
             {
-              title: "Mietgutachten",
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-people-discussing-work_23-2149741180.jpg",
-              imageAlt: "Full shot people discussing at work",
+              title: "Leasingrückgabe Beratung",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg",
+              imageAlt: "Leasingrückgabe Fahrzeugcheck",
               href: "#services"
             },
             {
-              title: "Schadensanalyse",
-              imageSrc: "https://img.b2bpic.net/free-photo/work-tools-desk_7939-3305.jpg",
-              imageAlt: "clipboard and construction tools on desk",
+              title: "Gebrauchtwagencheck vor dem Kauf",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg",
+              imageAlt: "Gebrauchtwagencheck Besichtigung",
               href: "#services"
             }
           ]}
@@ -149,43 +152,37 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialDeepCoverflow" data-webild-section-id="TestimonialDeepCoverflow-1" data-section="testimonial">
         <TestimonialDeepCoverflow
+          label="Erfahrungsberichte"
           title="Was unsere Kunden sagen"
-          description="Erfolgreiche Projekte und zufriedene Kunden in ganz NRW."
+          description="Vertrauen und Zufriedenheit bei Autofahrern, Firmenkunden und Leasingnehmern in Düsseldorf und Umgebung."
           items={[
             {
-              name: "Julia Fischer",
-              role: "Investor, Köln",
-              quote: "Sehr fundierte und schnelle Bewertung der Immobilie.",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-beautiful-young-woman-smiling_23-2148454539.jpg",
-              imageAlt: "Portrait of beautiful young woman smiling"
+              name: "Michael S.",
+              role: "Autofahrer aus Düsseldorf",
+              quote: "Nach meinem Auffahrunfall hat Herr Willemsen alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert.",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/contact.jpg",
+              imageAlt: "Kundenstimme Unfallgutachten Michael S."
             },
             {
-              name: "Simon Wagner",
-              role: "Hausbesitzer",
-              quote: "Das Gutachten hat uns vor einem teuren Fehler bewahrt.",
-              imageSrc: "https://img.b2bpic.net/free-photo/business-man-sitting-desk_23-2148349965.jpg",
-              imageAlt: "Business man sitting at desk"
+              name: "Thomas B.",
+              role: "Leasingnehmer",
+              quote: "Dank der Leasingrückgabe-Begutachtung der WM Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg",
+              imageAlt: "Kundenstimme Leasingrückgabe Thomas B."
             },
             {
-              name: "Laura Becker",
-              role: "Architektin",
-              quote: "Sehr gute Arbeit und Abstimmung beim Gutachten.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-lawyer-portrait_23-2151202434.jpg",
-              imageAlt: "Front view  lawyer portrait"
+              name: "Dr. Andreas K.",
+              role: "Oldtimer-Sammler",
+              quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell.",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg",
+              imageAlt: "Kundenstimme Oldtimergutachten Dr. Andreas K."
             },
             {
-              name: "Lukas Weber",
-              role: "Eigentümer",
-              quote: "Top Service und sehr zügige Bearbeitung.",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-talking-phone_23-2148479553.jpg",
-              imageAlt: "Side view man talking over phone"
-            },
-            {
-              name: "Sophie Müller",
-              role: "Gewerbekunde",
-              quote: "Transparente Berichte und erstklassige Beratung.",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-woman-close-window_1098-433.jpg",
-              imageAlt: "Smiling woman close to a window"
+              name: "Sabine M.",
+              role: "Gebrauchtwagenkäuferin",
+              quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die WM Gutachtenzentrale!",
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg",
+              imageAlt: "Kundenstimme Gebrauchtwagencheck Sabine M."
             }
           ]}
         />
@@ -194,36 +191,36 @@ export default function HomePage() {
       <div id="faq" data-webild-section="FaqGlyphRows" data-webild-section-id="FaqGlyphRows-1" data-section="faq">
         <FaqGlyphRows
           label="Häufige Fragen"
-          title="Wichtige Antworten zu unseren Gutachten"
-          description="Hier finden Sie Antworten zu Gutachten, Ablauf, Kosten und der Zertifizierung unserer Sachverständigen in NRW."
+          title="Antworten zu unseren Kfz-Gutachten"
+          description="Wichtige Fakten zu Kosten, Abwicklung, Vor-Ort-Terminen und der 24h-Erreichbarkeit der WM Gutachtenzentrale."
           button={{
-            text: "Kontakt aufnehmen",
-            href: "#contact"
+            text: "Frage stellen / Anrufen",
+            href: "tel:021120529948"
           }}
           items={[
             {
-              title: "Wie lange dauert ein Wertgutachten?",
-              description: "In der Regel erhalten Sie Ihr schriftliches Gutachten innerhalb von 10 bis 14 Tagen nach der Besichtigung. Bei dringenden Anlässen bieten wir eine bevorzugte Bearbeitung an."
+              title: "Was zeichnet die WM Gutachtenzentrale aus?",
+              description: "Wir arbeiten stets kundenorientiert, transparent und unabhängig. Unsere erstellten Gutachten sind prozesssicher und gerichtsfest. Wir sind 24 Stunden am Tag erreichbar – auch an Wochenenden und Feiertagen – und kommen direkt zu Ihrem Standort."
             },
             {
-              title: "Was kostet ein professionelles Gutachten?",
-              description: "Die Kosten richten sich nach Komplexität und Umfang des Objekts. Nach der Erstberatung erstellen wir für Sie ein transparentes Festpreisangebot."
+              title: "Wer bezahlt das Kfz-Unfallgutachten?",
+              description: "Bei einem unverschuldeten Verkehrsunfall ist die Haftpflichtversicherung des Verursachers gesetzlich verpflichtet, die Gesamtkosten des Kfz-Gutachters zu tragen. Wir rechnen direkt mit der gegnerischen Versicherung ab."
             },
             {
-              title: "Sind Ihre Experten staatlich geprüft?",
-              description: "Selbstverständlich sind alle unsere Fachkräfte staatlich geprüft und zertifiziert. Wir arbeiten stets nach den aktuellen gesetzlichen Standards und Qualitätsrichtlinien."
+              title: "Wie schnell erhalte ich mein Gutachten?",
+              description: "In der Regel ist Ihr Schadensgutachten bereits innerhalb von 24 bis 48 Stunden fertiggestellt und wird auf Wunsch umgehend an Sie sowie die regulierende Versicherung übermittelt."
             },
             {
-              title: "Welche Unterlagen werden für die Prüfung benötigt?",
-              description: "Relevant sind Grundbuchauszüge, Baupläne sowie Auskünfte aus dem Baulastenverzeichnis. Auf Wunsch unterstützen wir Sie aktiv beim Einholen aller Erfordernisse."
+              title: "Wie unterstützen Sie bei der Leasingrückgabe?",
+              description: "Wir begutachten Ihr Leasingfahrzeug vor der Abgabe an den Händler. Wir stellen fest, welche Schäden über normale Gebrauchsspuren hinausgehen, und geben Ihnen wirtschaftliche Reparaturempfehlungen."
             },
             {
-              title: "Wann ist ein gerichtliches Gutachten nötig?",
-              description: "Ein rechtssicheres Dokument wird häufig bei Erbschaften, Scheidungen oder Verkäufen verlangt. Es dient als anerkannter Nachweis gegenüber Behörden und Gerichten."
+              title: "Was leistet die WM Gutachtenzentrale beim Gebrauchtwagenkauf?",
+              description: "Wir begleiten Sie zum Besichtigungstermin und prüfen das Fahrzeug gründlich auf verdeckte Vorschäden, Lackdichte, Tachostand und Zustand aller wesentlichen Komponenten."
             },
             {
-              title: "In welchen Regionen in NRW sind Sie tätig?",
-              description: "Unser Sachverständigenbüro ist im gesamten Bundesland Nordrhein-Westfalen für Sie vor Ort. Termine vereinbaren wir flexibel und nah an Ihrem Standort."
+              title: "Welche Regionen deckt Ihr Vor-Ort-Service ab?",
+              description: "Wir sind im gesamten Raum Düsseldorf, Erkrath, Neuss, Ratingen, Mettmann und ganz Nordrhein-Westfalen flexibel für Sie vor Ort im Einsatz."
             }
           ]}
         />
@@ -231,30 +228,30 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactColumnWindow" data-webild-section-id="ContactColumnWindow-1" data-section="contact">
         <ContactColumnWindow
-          title="Jetzt Gutachten anfordern"
-          submitText="Nachricht senden"
-          successText="Vielen Dank, wir melden uns umgehend bei Ihnen."
+          title="Jetzt Gutachten anfordern oder 24h Service nutzen"
+          submitText="Anfrage kostenfrei absenden"
+          successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/hardhat-stationery-near-smartphone-cup_23-2147831967.jpg",
-              imageAlt: "hard hat and house model on desk"
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/contact.jpg",
+              imageAlt: "Kontakt WM Gutachtenzentrale Düsseldorf"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-clipboard-with-copy-space-shadow-leaves_23-2148379741.jpg",
-              imageAlt: "Flat lay clipboard with copy space and shadow leaves"
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg",
+              imageAlt: "Unfallaufnahme Vor-Ort-Service"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/circle-from-safety-gear-drafting-supplies_23-2147831939.jpg",
-              imageAlt: "Circle from safety gear and drafting supplies"
+              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/money.jpg",
+              imageAlt: "Kostenvoranschlag und Schadenregulierung"
             }
           ]}
           sendingText="Wird gesendet..."
           errorText="Fehler beim Senden. Bitte erneut versuchen."
           labels={{
-            name: "Ihr Name",
-            company: "Unternehmen",
-            email: "E-Mail-Adresse",
-            message: "Ihre Nachricht"
+            name: "Ihr Name / Ansprechpartner",
+            company: "Fahrzeugmodell / Kennzeichen",
+            email: "E-Mail-Adresse oder Telefonnummer",
+            message: "Ihr Anliegen (z.B. Unfallschaden, Wertgutachten, Leasingrückgabe)"
           }}
         />
       </div>
