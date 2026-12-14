@@ -16,7 +16,7 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
         <HeroColumnGrid
-          title="WM Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW"
+          title="MW Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW"
           description="Zertifizierte Kfz-Unfallgutachten, Wertgutachten, Leasingrückgabe & Beweissicherung. Neutral, unabhängig und rund um die Uhr erreichbar."
           primaryButton={{
             text: "Jetzt Gutachten anfordern / 24h Service",
