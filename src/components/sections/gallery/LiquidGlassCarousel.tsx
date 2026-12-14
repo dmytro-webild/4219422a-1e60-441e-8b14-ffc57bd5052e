@@ -25,37 +25,37 @@ export interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "photo://car accident damage inspection",
+    image: "https://img.b2bpic.net/free-photo/insurance-agent-working-site-car-accident-claim-process-people-car-insurance-claim_1150-18109.jpg",
     title: "Unfallgutachten & Schadensaufnahme",
     subtitle: "Unfallservice • Neutral & 100% kostenfrei",
     href: "#contact",
   },
   {
-    image: "photo://classic vintage car detail",
+    image: "https://img.b2bpic.net/free-photo/front-right-light-vintage-sedan-car_114579-4033.jpg",
     title: "Oldtimer & Klassiker Wertgutachten",
     subtitle: "Wertanalyse • Präzise Wertermittlung",
     href: "#contact",
   },
   {
-    image: "photo://luxury yacht in marina",
+    image: "https://img.b2bpic.net/free-photo/aesthetic-summer-holidays_23-2151982736.jpg",
     title: "Yacht- & Bootsgutachten",
     subtitle: "Maritim • Fachgerechte Bewertung",
     href: "#contact",
   },
   {
-    image: "photo://car engine inspection",
+    image: "https://img.b2bpic.net/free-photo/mechanic-using-cleaning-cloth_1170-1306.jpg",
     title: "Technisches Gutachten & Beweissicherung",
     subtitle: "Technikcheck • Gerichtsfeste Analyse",
     href: "#contact",
   },
   {
-    image: "photo://car leasing return check",
+    image: "https://img.b2bpic.net/free-photo/woman-enjoying-her-financially-independence-while-buying-car_23-2149434360.jpg",
     title: "Leasingrückgabe Begutachtung",
     subtitle: "Kostenersparnis • Schutz vor Nachzahlungen",
     href: "#contact",
   },
   {
-    image: "photo://car inspection auto repair shop",
+    image: "https://img.b2bpic.net/free-photo/full-shot-people-talking-about-repairs_23-2150171241.jpg",
     title: "Gebrauchtwagencheck vor dem Kauf",
     subtitle: "Kaufberatung • Unabhängige Prüfung",
     href: "#contact",
