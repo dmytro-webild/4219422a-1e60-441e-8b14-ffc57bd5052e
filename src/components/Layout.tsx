@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="default" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarBoxLinks
-          brand="WM Gutachtenzentrale"
+          brand="MW Gutachtenzentrale"
           navItems={[
             {
               name: "Über uns",
