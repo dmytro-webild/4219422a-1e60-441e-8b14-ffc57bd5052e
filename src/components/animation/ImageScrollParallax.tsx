@@ -16,8 +16,8 @@ type ImageScrollParallaxProps = {
 };
 
 const ImageScrollParallax = ({
-  imageSrc = "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/medium-shot-man-woman-talking_23-2150171287.jpg",
+  imageAlt = "Medium shot man and woman talking",
   strength = 0.15,
   className = "",
 }: ImageScrollParallaxProps) => {

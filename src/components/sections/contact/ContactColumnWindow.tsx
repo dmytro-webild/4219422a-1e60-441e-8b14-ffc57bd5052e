@@ -24,8 +24,8 @@ type ContactColumnWindowProps = {
 };
 
 const defaults: Photo[] = [
-  { imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-mechanic-inspecting-car_23-2148327519.jpg", imageAlt: "Front view female mechanic inspecting car" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/worker-fixes-damaged-car-motor-using-vr_482257-91110.jpg", imageAlt: "Worker fixes damaged car motor using VR" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/car-mechanic-female-manager-talking-while-examining-car-engine-breakdown-auto-repair-shop_637285-7686.jpg", imageAlt: "Car mechanic and female manager talking while examining car engine breakdown in auto repair shop" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1295.jpg", imageAlt: "Mechanic using laptop while servicing car engine" },
 ];
 
 const fieldDefs = [
