@@ -93,8 +93,8 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryProjectTrack" data-webild-section-id="GalleryProjectTrack-1" data-section="gallery" data-scene>
         <GalleryProjectTrack
+          label="Foto-Karussell mit Glas-Effekt"
           title="Gutachten-Kategorien im Überblick"
-          hoverLabel="Kategorie wählen & Gutachten anfordern"
           button={{
             text: "Jetzt Kontakt aufnehmen",
             href: "#contact"
@@ -104,36 +104,42 @@ export default function HomePage() {
               title: "Unfallgutachten & Schadensaufnahme",
               category: "Unfallservice",
               description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
+              imageSrc: "photo://car accident damage inspection",
               href: "#contact"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
               category: "Wertanalyse",
               description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
+              imageSrc: "photo://vintage classic car detail",
               href: "#contact"
             },
             {
               title: "Yacht- & Bootsgutachten",
               category: "Maritim",
               description: "Fachgerechte Bewertung von Sportbooten, Motoryachten & Schiffen in NRW.",
+              imageSrc: "photo://luxury yacht in marina",
               href: "#contact"
             },
             {
               title: "Technisches Gutachten & Beweissicherung",
               category: "Technikcheck",
               description: "Gerichtsfeste Ursachenanalyse bei Motorschäden & Aggregatmängeln.",
+              imageSrc: "photo://car engine technical inspection",
               href: "#contact"
             },
             {
               title: "Leasingrückgabe Begutachtung",
               category: "Kostenersparnis",
               description: "Schutz vor überhöhten Minderwert-Forderungen der Leasinggesellschaft.",
+              imageSrc: "photo://car leasing return check",
               href: "#contact"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
               category: "Kaufberatung",
               description: "Unabhängige Kaufprüfung vor Ort zur Vermeidung von verdeckten Schäden.",
+              imageSrc: "photo://car inspection auto repair shop",
               href: "#contact"
             }
           ]}
