@@ -221,6 +221,12 @@ export default function HomePage() {
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           sendingText="Wird gesendet..."
           errorText="Fehler beim Senden. Bitte erneut versuchen."
+          images={[
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanics-repairing-car-workshop_329181-11824.jpg",
+              imageAlt: "MW Gutachtenzentrale Düsseldorf"
+            }
+          ]}
           labels={{
             name: "Ihr Name / Ansprechpartner",
             company: "Fahrzeugmodell / Kennzeichen",
