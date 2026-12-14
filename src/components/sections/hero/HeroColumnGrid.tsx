@@ -21,7 +21,7 @@ type HeroColumnGridProps = {
 const EASE_OUT = [0.19, 1, 0.22, 1] as const;
 
 const HeroColumnGrid = ({
-  title = "WM Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW",
+  title = "MW Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW",
   description = "Zertifizierte Kfz-Unfallgutachten, Wertgutachten, Leasingrückgabe & Beweissicherung. Neutral, unabhängig und rund um die Uhr erreichbar.",
   primaryButton = { text: "Jetzt Gutachten anfordern / 24h Service", href: "#contact" },
   scrollHint = "24/7 Notdienst • Tel: 0211 / 20529948",
@@ -37,7 +37,7 @@ const HeroColumnGrid = ({
       <div className="absolute inset-0 z-0">
         <MirrorStage
           model={modernCarModel}
-          title="WM GUTACHTENZENTRALE"
+          title="MW GUTACHTENZENTRALE"
           glow="#2563eb"
           angle={-25}
           tilt={4}

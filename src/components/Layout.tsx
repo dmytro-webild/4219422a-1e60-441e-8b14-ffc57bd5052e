@@ -42,7 +42,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="WM Gutachtenzentrale – Ihr zertifizierter Kfz Sachverständiger in Düsseldorf & ganz NRW. 24/7 erreichbar unter 0211 / 20529948."
+          description="MW Gutachtenzentrale – Ihr zertifizierter Kfz Sachverständiger in Düsseldorf & ganz NRW. 24/7 erreichbar unter 0211 / 20529948."
           columns={[
             {
               title: "Navigation",
@@ -108,10 +108,10 @@ export default function Layout() {
               ]
             }
           ]}
-          wordmark="WM Gutachtenzentrale"
+          wordmark="MW Gutachtenzentrale"
           city="Düsseldorf"
           timeZone="Europe/Berlin"
-          copyright="© 2026 WM Gutachtenzentrale – Inhaber Mark Willemsen. Alle Rechte vorbehalten."
+          copyright="© 2026 MW Gutachtenzentrale – Inhaber Mark Willemsen. Alle Rechte vorbehalten."
           primaryButton={{
             text: "Gutachten anfordern",
             href: "#contact"
