@@ -12,7 +12,8 @@ import { localModelSrc } from "@/components/kit/localModelSrc";
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 export type MirrorStageProps = {
-  modelSrc: string;
+  modelSrc?: string;
+  model?: THREE.Object3D;
   title?: string;
   glow?: string;
   angle?: number;
@@ -88,7 +89,7 @@ const disposeModel = (model: THREE.Object3D) =>
     });
   });
 
-const MirrorStage = ({ modelSrc, title, glow = "#ffffff", angle = 0, tilt = 3, swing = 38, light = 0.85, prepare, ariaLabel = "3D model", className, titleClassName }: MirrorStageProps) => {
+const MirrorStage = ({ modelSrc, model: customModel, title, glow = "#ffffff", angle = 0, tilt = 3, swing = 38, light = 0.85, prepare, ariaLabel = "3D model", className, titleClassName }: MirrorStageProps) => {
   const hostRef = useRef<HTMLDivElement>(null);
   const cast = title ? 0.5 : 0;
 
@@ -253,31 +254,28 @@ const MirrorStage = ({ modelSrc, title, glow = "#ffffff", angle = 0, tilt = 3, s
     sizes.observe(host);
     view.observe(host);
 
-    const loader = new GLTFLoader();
-    loader.setMeshoptDecoder(MeshoptDecoder);
-    loader
-      .loadAsync(localModelSrc(modelSrc))
-      .then(async (gltf) => {
-        const built = prepare ? prepare(gltf.scene) : gltf.scene;
-        if (dead) {
-          disposeModel(built);
-          return;
-        }
-        built.updateMatrixWorld(true);
-        const bounds = new THREE.Box3().setFromObject(built, true);
-        const centre = bounds.getCenter(new THREE.Vector3());
-        tall = Math.max(0.0001, bounds.max.y - bounds.min.y);
-        built.traverse((node) => {
-          const mesh = node as THREE.Mesh;
-          if (!mesh.isMesh) return;
-          const at = mesh.geometry.attributes.position;
-          const gap = Math.max(1, Math.floor(at.count / 150));
-          for (let i = 0; i < at.count; i += gap) probe.push(new THREE.Vector3().fromBufferAttribute(at, i).applyMatrix4(mesh.matrixWorld).sub(centre));
-        });
-        wide = 2 * probe.reduce((most, p) => Math.max(most, Math.hypot(p.x, p.z)), 0.0001);
-        built.position.sub(centre);
-        pivot.add(built);
-        await renderer.compileAsync(scene, camera);
+    const setupModel = (sourceObject: THREE.Object3D) => {
+      const built = prepare ? prepare(sourceObject) : sourceObject;
+      if (dead) {
+        disposeModel(built);
+        return;
+      }
+      built.updateMatrixWorld(true);
+      const bounds = new THREE.Box3().setFromObject(built, true);
+      const centre = bounds.getCenter(new THREE.Vector3());
+      tall = Math.max(0.0001, bounds.max.y - bounds.min.y);
+      built.traverse((node) => {
+        const mesh = node as THREE.Mesh;
+        if (!mesh.isMesh) return;
+        const at = mesh.geometry.attributes.position;
+        if (!at) return;
+        const gap = Math.max(1, Math.floor(at.count / 150));
+        for (let i = 0; i < at.count; i += gap) probe.push(new THREE.Vector3().fromBufferAttribute(at, i).applyMatrix4(mesh.matrixWorld).sub(centre));
+      });
+      wide = 2 * probe.reduce((most, p) => Math.max(most, Math.hypot(p.x, p.z)), 0.0001);
+      built.position.sub(centre);
+      pivot.add(built);
+      void renderer.compileAsync(scene, camera).then(() => {
         if (dead) {
           disposeModel(built);
           return;
@@ -285,8 +283,21 @@ const MirrorStage = ({ modelSrc, title, glow = "#ffffff", angle = 0, tilt = 3, s
         model = built;
         host.style.opacity = "1";
         play();
-      })
-      .catch((error) => console.warn("MirrorStage: could not load the model", error));
+      });
+    };
+
+    if (customModel) {
+      setupModel(customModel.clone());
+    } else if (modelSrc) {
+      const loader = new GLTFLoader();
+      loader.setMeshoptDecoder(MeshoptDecoder);
+      loader
+        .loadAsync(localModelSrc(modelSrc))
+        .then((gltf) => {
+          setupModel(gltf.scene);
+        })
+        .catch((error) => console.warn("MirrorStage: could not load the model", error));
+    }
 
     return () => {
       dead = true;
@@ -300,7 +311,7 @@ const MirrorStage = ({ modelSrc, title, glow = "#ffffff", angle = 0, tilt = 3, s
       [shade, mirror, flat, plane, shadow.material, reflection.material, renderer].forEach((item) => item.dispose());
       canvas.remove();
     };
-  }, [modelSrc, prepare, glow, angle, tilt, swing, light, cast]);
+  }, [modelSrc, customModel, prepare, glow, angle, tilt, swing, light, cast]);
 
   return (
     <section aria-label={ariaLabel} className={cn("relative h-svh w-full overflow-hidden", className)}>
