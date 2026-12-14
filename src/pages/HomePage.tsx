@@ -104,42 +104,42 @@ export default function HomePage() {
               title: "Unfallgutachten & Schadensaufnahme",
               category: "Unfallservice",
               description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
-              imageSrc: "photo://car accident damage inspection",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanics-repairing-car-workshop_329181-11824.jpg",
               href: "#contact"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
               category: "Wertanalyse",
               description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
-              imageSrc: "photo://vintage classic car detail",
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-new-car-with-back-door-open_23-2148332892.jpg",
               href: "#contact"
             },
             {
               title: "Yacht- & Bootsgutachten",
               category: "Maritim",
               description: "Fachgerechte Bewertung von Sportbooten, Motoryachten & Schiffen in NRW.",
-              imageSrc: "photo://luxury yacht in marina",
+              imageSrc: "https://img.b2bpic.net/free-photo/sailing-boats-yachts-pier-stockholm-front-city-center_72229-274.jpg",
               href: "#contact"
             },
             {
               title: "Technisches Gutachten & Beweissicherung",
               category: "Technikcheck",
               description: "Gerichtsfeste Ursachenanalyse bei Motorschäden & Aggregatmängeln.",
-              imageSrc: "photo://car engine technical inspection",
+              imageSrc: "https://img.b2bpic.net/free-photo/female-mechanic-examining-car_1170-1247.jpg",
               href: "#contact"
             },
             {
               title: "Leasingrückgabe Begutachtung",
               category: "Kostenersparnis",
               description: "Schutz vor überhöhten Minderwert-Forderungen der Leasinggesellschaft.",
-              imageSrc: "photo://car leasing return check",
+              imageSrc: "https://img.b2bpic.net/free-photo/young-car-dealer-signing-car-papers_23-2148333006.jpg",
               href: "#contact"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
               category: "Kaufberatung",
               description: "Unabhängige Kaufprüfung vor Ort zur Vermeidung von verdeckten Schäden.",
-              imageSrc: "photo://car inspection auto repair shop",
+              imageSrc: "https://img.b2bpic.net/free-photo/low-angle-mechanical-woman-working_23-2148327537.jpg",
               href: "#contact"
             }
           ]}
