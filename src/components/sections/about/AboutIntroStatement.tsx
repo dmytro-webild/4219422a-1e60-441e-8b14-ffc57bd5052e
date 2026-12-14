@@ -119,7 +119,7 @@ const AboutIntroStatement = ({
             </div>
             <div>
               <p className="font-heading font-semibold text-sm">Mark Willemsen</p>
-              <p className="text-xs text-slate-300 font-mono">Inhaber & Zertifizierter Kfz-Sachverständiger</p>
+              <p className="text-xs text-slate-300 font-mono">Inhaber &amp; Zertifizierter Kfz-Meister</p>
             </div>
           </div>
         </motion.div>
