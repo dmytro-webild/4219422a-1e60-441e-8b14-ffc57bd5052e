@@ -35,8 +35,8 @@ export default function HomePage() {
             text: "Unsere Leistungen",
             href: "#services"
           }}
-          imageSrc="photo://professional vehicle appraiser inspecting modern luxury car in clean workshop"
-          imageAlt="Zertifizierter Kfz-Gutachter der WM Gutachtenzentrale bei der Fahrzeugprüfung"
+          imageSrc="https://img.b2bpic.net/free-photo/man-choosing-car-talking-with-salesperson_1303-25586.jpg"
+          imageAlt="Man choosing a car and talking with salesperson"
         />
       </div>
 
@@ -55,8 +55,8 @@ export default function HomePage() {
                 "Direkte Abrechnung mit dem Versicherungsträger",
                 "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "photo://car appraiser inspecting accident damage on modern vehicle",
-              imageAlt: "Kfz-Gutachter der WM Gutachtenzentrale prüft Karosserieschaden",
+              imageSrc: "https://img.b2bpic.net/free-photo/successful-arab-man-wear-striped-shirt-sunglasses-pose-near-his-white-suv-car-with-laptop-hand_627829-4293.jpg",
+              imageAlt: "Successful arab man wear in striped shirt and sunglasses pose near his white suv car with laptop in hand",
               href: "#contact"
             },
             {
@@ -67,8 +67,8 @@ export default function HomePage() {
                 "Objektive Wertermittlung für An- und Verkauf",
                 "Detaillierte Dokumentation in Wort & Bild"
               ],
-              imageSrc: "photo://classic sports car in clean valuation showroom",
-              imageAlt: "Wertgutachten für Oldtimer und Klassiker",
+              imageSrc: "https://img.b2bpic.net/free-photo/aged-russian-retro-sedan-old_1303-318.jpg",
+              imageAlt: "aged russian retro sedan old",
               href: "#contact"
             },
             {
@@ -79,8 +79,8 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "photo://vehicle appraiser inspecting modern car body with tablet",
-              imageAlt: "Unabhängige Begutachtung zur Leasingrückgabe",
+              imageSrc: "https://img.b2bpic.net/free-photo/business-man-sitting-back-sit-car-using-tablet_1303-24078.jpg",
+              imageAlt: "Business man sitting on the back sit of a car using tablet",
               href: "#contact"
             },
             {
@@ -91,8 +91,8 @@ export default function HomePage() {
                 "Kostenfreie Fahrzeugaufnahme & Beweissicherung an unserem Büro",
                 "Kompetente Kaufberatung & Gebrauchtwagencheck vor Ort"
               ],
-              imageSrc: "photo://automotive engineer inspecting modern engine bay in service center",
-              imageAlt: "Technisches Gutachten und Beweissicherung",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-mechanic-using-laptop-while-examining-engine-auto-repair-shop_637285-8652.jpg",
+              imageAlt: "Car mechanic using laptop while examining engine in auto repair shop",
               href: "#contact"
             }
           ]}
@@ -112,48 +112,48 @@ export default function HomePage() {
               title: "Unfallgutachten & Schadensaufnahme",
               category: "Unfallservice",
               description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
-              imageSrc: "photo://car appraiser examining damaged front bumper of modern sedan",
-              imageAlt: "Schadensaufnahme und Unfallgutachten Vor-Ort",
+              imageSrc: "https://img.b2bpic.net/free-photo/auto-repair-man-writing-notes-while-his-customer-is-pointing-problematic-spot-vehicle-hood-workshop_637285-7704.jpg",
+              imageAlt: "Auto repair man writing notes while his customer is pointing at problematic spot on vehicle hood in a workshop",
               href: "#contact"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
               category: "Wertanalyse",
               description: "Präzise Wertermittlung & Zustandsnoten für Versicherungen und Sammler.",
-              imageSrc: "photo://vintage classic car in showroom for expert valuation",
-              imageAlt: "Wertgutachten für Oldtimer und Klassiker",
+              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_74190-285.jpg",
+              imageAlt: "Headlight lamp car",
               href: "#contact"
             },
             {
               title: "Yacht- & Bootsgutachten",
               category: "Maritim",
               description: "Fachgerechte Bewertung von Sportbooten, Motoryachten & Schiffen in NRW.",
-              imageSrc: "photo://luxurious motor yacht on water for maritime valuation",
-              imageAlt: "Yacht- und Bootsgutachten in NRW",
+              imageSrc: "https://img.b2bpic.net/free-photo/view-luxurious-cruise-ship_23-2150785124.jpg",
+              imageAlt: "View of luxurious cruise ship",
               href: "#contact"
             },
             {
               title: "Technisches Gutachten & Beweissicherung",
               category: "Technikcheck",
               description: "Gerichtsfeste Ursachenanalyse bei Motorschäden & Aggregatmängeln.",
-              imageSrc: "photo://automotive expert using diagnostic laptop on modern car engine",
-              imageAlt: "Technisches Gutachten und Motordiagnose",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-using-laptop-while-servicing-car-engine_1170-1334.jpg",
+              imageAlt: "Mechanic using laptop while servicing a car engine",
               href: "#contact"
             },
             {
               title: "Leasingrückgabe Begutachtung",
               category: "Kostenersparnis",
               description: "Schutz vor überhöhten Minderwert-Forderungen der Leasinggesellschaft.",
-              imageSrc: "photo://car appraiser measuring paint thickness on modern car",
-              imageAlt: "Zustandsprüfung vor der Leasingrückgabe",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-doctor-eye-working_23-2148920069.jpg",
+              imageAlt: "Close up doctor eye working",
               href: "#contact"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
               category: "Kaufberatung",
               description: "Unabhängige Kaufprüfung vor Ort zur Vermeidung von verdeckten Schäden.",
-              imageSrc: "photo://vehicle inspector checking modern luxury car before purchase",
-              imageAlt: "Gebrauchtwagen-Check vor dem Kauf",
+              imageSrc: "https://img.b2bpic.net/free-photo/business-man-choosing-car-car-salon_1303-26816.jpg",
+              imageAlt: "Business man choosing a car in a car salon",
               href: "#contact"
             }
           ]}
@@ -170,29 +170,29 @@ export default function HomePage() {
               name: "Michael S.",
               role: "Autofahrer aus Düsseldorf",
               quote: "Nach meinem Auffahrunfall hat die WM Gutachtenzentrale alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert.",
-              imageSrc: "photo://professional male car owner standing near modern sedan",
-              imageAlt: "Michael S. - Zufriedener Kunde der WM Gutachtenzentrale"
+              imageSrc: "https://img.b2bpic.net/free-photo/businessman-standing-auto-salon-smiling-camera_7502-9589.jpg",
+              imageAlt: "Businessman standing at auto salon and smiling on camera"
             },
             {
               name: "Thomas B.",
               role: "Leasingnehmer",
               quote: "Dank der Leasingrückgabe-Begutachtung der WM Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!",
-              imageSrc: "photo://businessman standing near modern executive car",
-              imageAlt: "Thomas B. - Leasingnehmer nach Gutachten"
+              imageSrc: "https://img.b2bpic.net/free-photo/senior-business-man-talking-phone_1303-23561.jpg",
+              imageAlt: "Senior business man talking on the phone"
             },
             {
               name: "Dr. Andreas K.",
               role: "Oldtimer-Sammler",
               quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell.",
-              imageSrc: "photo://gentleman standing near classic vintage car",
-              imageAlt: "Dr. Andreas K. - Oldtimer-Sammler"
+              imageSrc: "https://img.b2bpic.net/free-photo/summertime-holidays-travel_343059-3603.jpg",
+              imageAlt: "Summertime, holidays and travel."
             },
             {
               name: "Sabine M.",
               role: "Gebrauchtwagenkäuferin",
               quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die WM Gutachtenzentrale!",
-              imageSrc: "photo://professional woman standing near modern car",
-              imageAlt: "Sabine M. - Gebrauchtwagenkäuferin"
+              imageSrc: "https://img.b2bpic.net/free-photo/confident-woman-posing-front-car_23-2148384979.jpg",
+              imageAlt: "Confident woman posing in front of a car"
             }
           ]}
         />
@@ -243,16 +243,16 @@ export default function HomePage() {
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           images={[
             {
-              imageSrc: "photo://professional car appraiser inspecting modern car in workshop",
-              imageAlt: "Kfz-Gutachten und Schadensanalyse in der Werkstatt"
+              imageSrc: "https://img.b2bpic.net/free-photo/engineer-checking-car-performance_482257-81473.jpg",
+              imageAlt: "Engineer checking car performance"
             },
             {
-              imageSrc: "photo://automotive expert running computer diagnostics on modern vehicle",
-              imageAlt: "Diagnose und Kfz-Gutachten Vor-Ort"
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-working-laptop_1170-1629.jpg",
+              imageAlt: "Mechanic working on laptop"
             },
             {
-              imageSrc: "photo://friendly car appraiser explaining report to customer near modern vehicle",
-              imageAlt: "Persönliche Beratung für Ihr Kfz-Gutachten in Düsseldorf & NRW"
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-smiley-man-holding-paper_23-2150171318.jpg",
+              imageAlt: "Front view smiley man holding paper"
             }
           ]}
           sendingText="Wird gesendet..."
