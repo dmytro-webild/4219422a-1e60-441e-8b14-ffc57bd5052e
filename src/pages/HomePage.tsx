@@ -19,13 +19,11 @@ export default function HomePage() {
           title="WM Gutachtenzentrale – Ihr Kfz Sachverständiger in Düsseldorf & NRW"
           description="Zertifizierte Kfz-Unfallgutachten, Wertgutachten, Leasingrückgabe & Beweissicherung. Neutral, unabhängig und rund um die Uhr erreichbar."
           primaryButton={{
-            text: "Gutachten anfordern",
+            text: "Jetzt Gutachten anfordern / 24h Service",
             href: "#contact"
           }}
           scrollHint="24/7 Notdienst • Tel: 0211 / 20529948"
-          imageSrc="https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=1"
-          imageAlt="WM Gutachtenzentrale Schadensaufnahme und Kfz Gutachten"
-          introDelay={1.7}
+          introDelay={0.2}
         />
       </div>
 
@@ -37,7 +35,7 @@ export default function HomePage() {
             text: "Unsere Leistungen",
             href: "#services"
           }}
-          imageSrc="https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg?_wi=1"
+          imageSrc="photo://modern automotive expert inspecting luxury sports car in clean workshop"
           imageAlt="Kfz Meister und Sachverständiger Mark Willemsen bei der Inspektion"
         />
       </div>
@@ -57,7 +55,7 @@ export default function HomePage() {
                 "Direkte Abrechnung mit dem Versicherungsträger",
                 "Ermittlung von Reparaturkosten, Wertminderung & Restwert"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=2",
+              imageSrc: "photo://modern car accident inspection damage assessment in professional studio",
               imageAlt: "Kfz-Unfallgutachten Schadensaufnahme",
               href: "#contact"
             },
@@ -69,7 +67,7 @@ export default function HomePage() {
                 "Objektive Wertermittlung für An- und Verkauf",
                 "Detaillierte Dokumentation in Wort & Bild"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg?_wi=1",
+              imageSrc: "photo://classic vintage sports car in modern luxury showroom",
               imageAlt: "Oldtimer und KFZ Wertgutachten",
               href: "#contact"
             },
@@ -81,7 +79,7 @@ export default function HomePage() {
                 "Konkrete Empfehlungen für preisgünstige Reparaturen vor Abgabe",
                 "Checkliste für Schlüssel, Unterlagen & Zubehör"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg?_wi=1",
+              imageSrc: "photo://car key handover luxury vehicle inspection",
               imageAlt: "Leasingrückgabe Gutachten und Schlüsselprüfung",
               href: "#contact"
             },
@@ -93,7 +91,7 @@ export default function HomePage() {
                 "Kostenfreie Fahrzeugaufnahme & Beweissicherung an unserem Büro",
                 "Kompetente Kaufberatung & Gebrauchtwagencheck vor Ort"
               ],
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/motor.jpg?_wi=1",
+              imageSrc: "photo://car engine diagnostic inspection in high tech workshop",
               imageAlt: "Technisches Gutachten Motor und Baugruppen",
               href: "#contact"
             }
@@ -112,37 +110,37 @@ export default function HomePage() {
           items={[
             {
               title: "Unfallgutachten & Schadensaufnahme",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=3",
+              imageSrc: "photo://expert inspecting car damage with digital tablet",
               imageAlt: "Unfallgutachten Schadensaufnahme",
               href: "#services"
             },
             {
               title: "Oldtimer & Klassiker Wertgutachten",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg?_wi=2",
+              imageSrc: "photo://classic car restoration showroom",
               imageAlt: "Oldtimer Gutachten",
               href: "#services"
             },
             {
               title: "Yacht- & Bootsgutachten",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/bootsgutachten.jpg",
+              imageSrc: "photo://luxury yacht docked at modern marina harbor",
               imageAlt: "Bootsgutachten und Yachtbewertung",
               href: "#services"
             },
             {
               title: "Technisches Gutachten & Mängelanalyse",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/motor.jpg?_wi=2",
+              imageSrc: "photo://car engine detail diagnostic check",
               imageAlt: "Technisches Gutachten",
               href: "#services"
             },
             {
               title: "Leasingrückgabe Beratung",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg?_wi=2",
+              imageSrc: "photo://leasing vehicle handover check",
               imageAlt: "Leasingrückgabe Fahrzeugcheck",
               href: "#services"
             },
             {
               title: "Gebrauchtwagencheck vor dem Kauf",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg?_wi=2",
+              imageSrc: "photo://automotive expert inspecting luxury sedan",
               imageAlt: "Gebrauchtwagencheck Besichtigung",
               href: "#services"
             }
@@ -160,28 +158,28 @@ export default function HomePage() {
               name: "Michael S.",
               role: "Autofahrer aus Düsseldorf",
               quote: "Nach meinem Auffahrunfall hat Herr Willemsen alles extrem zügig und kompetent abgewickelt. Das Gutachten lag binnen 24h vor und die Versicherung hat den Schaden komplett reguliert.",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/contact.jpg?_wi=1",
+              imageSrc: "photo://friendly professional male automotive consultant portrait",
               imageAlt: "Kundenstimme Unfallgutachten Michael S."
             },
             {
               name: "Thomas B.",
               role: "Leasingnehmer",
               quote: "Dank der Leasingrückgabe-Begutachtung der WM Gutachtenzentrale konnte ich vor der Abgabe zwei Kratzer günstig beheben lassen und habe hunderte Euros gespart!",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/keys.jpg?_wi=3",
+              imageSrc: "photo://business man near modern car smiling",
               imageAlt: "Kundenstimme Leasingrückgabe Thomas B."
             },
             {
               name: "Dr. Andreas K.",
               role: "Oldtimer-Sammler",
               quote: "Erstklassiges Wertgutachten für meinen Klassiker. Sehr detaillierte Recherche, prozesssicher und absolut professionell.",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/oldtimer.jpg?_wi=3",
+              imageSrc: "photo://classic car collector next to vintage sports car",
               imageAlt: "Kundenstimme Oldtimergutachten Dr. Andreas K."
             },
             {
               name: "Sabine M.",
               role: "Gebrauchtwagenkäuferin",
               quote: "Der Gebrauchtwagencheck vor Ort hat uns vor einem Fehlkauf bewahrt. Die Verhandlungsunterstützung war Gold wert. Vielen Dank an die WM Gutachtenzentrale!",
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/mechanic.jpg?_wi=3",
+              imageSrc: "photo://confident woman holding car keys near modern vehicle",
               imageAlt: "Kundenstimme Gebrauchtwagencheck Sabine M."
             }
           ]}
@@ -233,15 +231,15 @@ export default function HomePage() {
           successText="Vielen Dank! Wir melden uns umgehend bei Ihnen zurück."
           images={[
             {
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/contact.jpg?_wi=2",
+              imageSrc: "photo://modern vehicle inspection center office exterior",
               imageAlt: "Kontakt WM Gutachtenzentrale Düsseldorf"
             },
             {
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/header/unfallgutachten.jpeg?_wi=4",
+              imageSrc: "photo://expert car appraiser examining vehicle",
               imageAlt: "Unfallaufnahme Vor-Ort-Service"
             },
             {
-              imageSrc: "https://www.gutachtenzentrale-nrw.de/images/headerSmall/money.jpg",
+              imageSrc: "photo://car keys and valuation documents on modern desk",
               imageAlt: "Kostenvoranschlag und Schadenregulierung"
             }
           ]}
