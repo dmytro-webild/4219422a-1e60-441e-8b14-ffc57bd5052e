@@ -112,7 +112,7 @@ export default function HomePage() {
               title: "Unfallgutachten & Schadensaufnahme",
               category: "Unfallservice",
               description: "Neutral & 100% kostenfrei für Geschädigte. Schnellste Abwicklung in 24h.",
-              imageSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-checking-car-s-performance-while-running-diagnostic-laptop-repair-shop_637285-7674.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-checking-car-s-performance-while-running-diagnostic-laptop-repair-shop_637285-7674.jpg?_wi=1",
               imageAlt: "Mid adult mechanic checking cars performance while running diagnostic on laptop in a repair shop",
               href: "#contact"
             },
@@ -247,7 +247,7 @@ export default function HomePage() {
               imageAlt: "Kfz-Gutachten und Schadensanalyse in der Werkstatt"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-checking-car-s-performance-while-running-diagnostic-laptop-repair-shop_637285-7674.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-checking-car-s-performance-while-running-diagnostic-laptop-repair-shop_637285-7674.jpg?_wi=2",
               imageAlt: "Diagnose und Kfz-Gutachten Vor-Ort"
             },
             {
